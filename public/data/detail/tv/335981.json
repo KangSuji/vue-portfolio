@@ -1,0 +1,25 @@
+{
+  "id": 335981,
+  "mediaType": "tv",
+  "title": "컹크의 색다른 영화 이야기",
+  "originalTitle": "Cunk on Cinema",
+  "tagline": "",
+  "genres": [
+    {
+      "id": 35,
+      "name": "코미디"
+    },
+    {
+      "id": 99,
+      "name": "다큐멘터리"
+    }
+  ],
+  "rating": 7.2,
+  "releaseDate": "2026-11-12",
+  "overview": "필로미나 컹크가 영화사를 가로지르는 블록버스터급 여정에 나선다. 영화 전문가들을 당황하게 만드는 짓궂은 모큐멘터리 시리즈.",
+  "posterUrl": "https://media.themoviedb.org/t/p/w220_and_h330_face/zrrRRvavkLQupkC6aEkdA8sX4E8.jpg",
+  "backdropUrl": "https://media.themoviedb.org/t/p/w780/3NA7FxkqAaG1buZC1WtdPDpMlZg.jpg",
+  "homepage": "https://www.bbc.co.uk/programmes/m0033jdb",
+  "numberOfSeasons": 1,
+  "numberOfEpisodes": 3
+}

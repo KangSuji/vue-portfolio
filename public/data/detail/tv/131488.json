@@ -1,0 +1,21 @@
+{
+  "id": 131488,
+  "mediaType": "tv",
+  "title": "황후 엘리자베트",
+  "originalTitle": "Die Kaiserin",
+  "tagline": "",
+  "genres": [
+    {
+      "id": 18,
+      "name": "드라마"
+    }
+  ],
+  "rating": 7.7,
+  "releaseDate": "2022-09-29",
+  "overview": "프란츠 황제에게 한눈에 반해 예기치 않게 그의 신부가 된 엘리자베트. 자유분방하고 반항적인 그녀가 갈등과 음모로 가득한 빈 궁정에 입성한다.",
+  "posterUrl": "https://media.themoviedb.org/t/p/w220_and_h330_face/sixRdWKWlLwIMqkHejsIvvqgI66.jpg",
+  "backdropUrl": "https://media.themoviedb.org/t/p/w780/lnPf1rCmSgcowbhMPH4M1avSApm.jpg",
+  "homepage": "https://www.netflix.com/title/81222923",
+  "numberOfSeasons": 3,
+  "numberOfEpisodes": 18
+}

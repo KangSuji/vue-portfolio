@@ -3,16 +3,16 @@
   "mediaType": "movie",
   "title": "가능한 사랑",
   "originalTitle": "가능한 사랑",
-  "tagline": "",
+  "tagline": "같은 카메라 앞, 서로 다른 삶을 부러워하는 두 부부",
   "genres": [
     {
       "id": 18,
       "name": "드라마"
     }
   ],
-  "rating": 7.6,
+  "rating": 7.4,
   "releaseDate": "2026-09-23",
-  "overview": "해고 노동자와 그의 아내 그리고 다큐멘터리 감독과 그녀의 남편. 두 부부가 다큐멘터리 제작을 계기로 만나, 서로의 다른 삶과 숨은 욕망을 마주한다.",
+  "overview": "대규모 해고로 일터를 잃은 용접공 호석은 복직을 요구하던 싸움마저 진압당한 뒤 술에 기대며 아내 미옥과 아들 곁에서 버틴다. 동료의 장례식에서 이 가족을 지켜본 다큐멘터리 감독 예지는 구조조정이 남긴 삶을 카메라에 담고 싶다며 다가온다. 미옥은 자신의 이야기에 귀 기울이는 예지와 그녀의 남편 상우가 누리는 여유로운 생활에 점차 매료된다. 반면 호석은 인터뷰를 거부하며, 남의 시선 속에서 자신의 상처가 설명되는 상황을 불편해한다. 촬영을 계기로 가까워진 두 부부 사이에는 연대의 마음과 함께 경제적 격차, 부러움, 드러내지 못한 욕망이 쌓여간다. 카메라 앞에서 시작된 만남이 일상 깊숙이 들어올수록, 서로를 이해한다는 말의 의미도 흔들리기 시작한다.",
   "posterUrl": "https://media.themoviedb.org/t/p/w220_and_h330_face/7UAzxqezg5yvZyK3k62wOAzg0Zs.jpg",
   "backdropUrl": "https://media.themoviedb.org/t/p/w780/k0BY5D4Ya6NHhsvNYMmaabpvUtS.jpg",
   "homepage": "",

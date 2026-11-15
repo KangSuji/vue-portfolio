@@ -1,0 +1,25 @@
+{
+  "id": 291507,
+  "mediaType": "tv",
+  "title": "더 바디",
+  "originalTitle": "The Body",
+  "tagline": "",
+  "genres": [
+    {
+      "id": 9648,
+      "name": "미스터리"
+    },
+    {
+      "id": 18,
+      "name": "드라마"
+    }
+  ],
+  "rating": 7.5,
+  "releaseDate": "2026-11-11",
+  "overview": "핼러윈 밤, 여학생 댄스팀의 입단식이 끔찍한 사태로 번지면서 단원들이 가톨릭적 죄책감과 불경한 욕망, 섬뜩한 환영에 휩싸인다.",
+  "posterUrl": "https://media.themoviedb.org/t/p/w220_and_h330_face/195kCuy2RqGaEAZDDpGTx7gBUBZ.jpg",
+  "backdropUrl": "https://media.themoviedb.org/t/p/w780/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
+  "homepage": "https://www.netflix.com/title/81983578",
+  "numberOfSeasons": 1,
+  "numberOfEpisodes": 8
+}

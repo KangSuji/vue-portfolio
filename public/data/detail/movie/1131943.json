@@ -1,0 +1,28 @@
+{
+  "id": 1131943,
+  "mediaType": "movie",
+  "title": "매든",
+  "originalTitle": "Madden",
+  "tagline": "",
+  "genres": [
+    {
+      "id": 18,
+      "name": "드라마"
+    },
+    {
+      "id": 36,
+      "name": "역사"
+    },
+    {
+      "id": 35,
+      "name": "코미디"
+    }
+  ],
+  "rating": 6.9,
+  "releaseDate": "2026-11-18",
+  "overview": "매든'은 미국이 사랑한 우상의 삶을 바탕으로 한 영화로, 존 매든이 앨 데이비스와 함께 레이더스를 슈퍼볼 정상에 올리고, 풋볼 역사상 가장 위대한 해설자가 되고, 나아가 전 세계적인 비디오 게임 '매든 NFL'을 완성하기까지의 놀라운 여정을 그린다. 비범한 기백과 아내 버지니아와의 동행, 그리고 사람과 풋볼을 향한 진심 어린 애정으로 스포츠를 뛰어넘은 천재에게 바치는 찬사.",
+  "posterUrl": "https://media.themoviedb.org/t/p/w220_and_h330_face/2KSkB9zZ7fbglFIsur4Ho8sYxaV.jpg",
+  "backdropUrl": "https://media.themoviedb.org/t/p/w780/lRsapglJZIyMfGl8oQyNASlZqDC.jpg",
+  "homepage": "",
+  "runtime": 112
+}

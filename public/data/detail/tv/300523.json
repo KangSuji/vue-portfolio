@@ -1,0 +1,25 @@
+{
+  "id": 300523,
+  "mediaType": "tv",
+  "title": "푸른길",
+  "originalTitle": "푸른길",
+  "tagline": "",
+  "genres": [
+    {
+      "id": 80,
+      "name": "범죄"
+    },
+    {
+      "id": 9648,
+      "name": "미스터리"
+    }
+  ],
+  "rating": 7.4,
+  "releaseDate": "2026-11-20",
+  "overview": "사지가 뒤틀린 시체, 의문의 메시지, 국경을 넘어 반복되는 끔찍한 살인사건을 쫓는 두 형사의 이야기",
+  "posterUrl": "https://media.themoviedb.org/t/p/w220_and_h330_face/9mmOjx2bWuLd9NnVpC71OUEXBym.jpg",
+  "backdropUrl": "https://media.themoviedb.org/t/p/w780/7ojpD6ARKYhRxnsjzMIrorOfj4T.jpg",
+  "homepage": "https://www.netflix.com/title/81941626",
+  "numberOfSeasons": 1,
+  "numberOfEpisodes": 8
+}

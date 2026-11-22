@@ -1,0 +1,24 @@
+{
+  "id": 1551025,
+  "mediaType": "movie",
+  "title": "스타의 보디가드",
+  "originalTitle": "Guarding Stars",
+  "tagline": "",
+  "genres": [
+    {
+      "id": 10749,
+      "name": "로맨스"
+    },
+    {
+      "id": 35,
+      "name": "코미디"
+    }
+  ],
+  "rating": 7,
+  "releaseDate": "2026-11-18",
+  "overview": "연말 동안 매력적인 액션 스타의 경호 업무를 맡게 된 원칙주의 철벽 경호원. 묘한 기류가 흐르는 두 사람의 만남 속에 비밀이 하나둘 드러나고, 크리스마스는 생각보다 훨씬 복잡하게 꼬여만 간다.",
+  "posterUrl": "https://media.themoviedb.org/t/p/w220_and_h330_face/5bsXFYXOlbzHBpl9mPaxmOPIQJ9.jpg",
+  "backdropUrl": "https://media.themoviedb.org/t/p/w780/qHvap0vpfTBIbv7cnR0OyBRqQHG.jpg",
+  "homepage": "",
+  "runtime": 109
+}

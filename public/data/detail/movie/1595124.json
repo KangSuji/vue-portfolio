@@ -1,0 +1,36 @@
+{
+  "id": 1595124,
+  "mediaType": "movie",
+  "title": "스텝스",
+  "originalTitle": "Steps",
+  "tagline": "",
+  "genres": [
+    {
+      "id": 16,
+      "name": "애니메이션"
+    },
+    {
+      "id": 10751,
+      "name": "가족"
+    },
+    {
+      "id": 35,
+      "name": "코미디"
+    },
+    {
+      "id": 12,
+      "name": "모험"
+    },
+    {
+      "id": 14,
+      "name": "판타지"
+    }
+  ],
+  "rating": 6.8,
+  "releaseDate": "2026-11-20",
+  "overview": "독특한 매력이 넘치는 액션 코미디. 신데렐라의 '못된' 의붓자매 릴리스가 요정 대모의 요술봉을 훔치면서 우리가 알던 동화 속 이야기가 완전히 뒤집힌다.",
+  "posterUrl": "https://media.themoviedb.org/t/p/w220_and_h330_face/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg",
+  "backdropUrl": "https://media.themoviedb.org/t/p/w780/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
+  "homepage": "https://www.netflix.com/kr/title/81212809",
+  "runtime": 107
+}

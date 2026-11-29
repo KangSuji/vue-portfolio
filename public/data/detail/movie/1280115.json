@@ -1,0 +1,20 @@
+{
+  "id": 1280115,
+  "mediaType": "movie",
+  "title": "'워리어 키드' - Way of the Warrior Kid",
+  "originalTitle": "Way of the Warrior Kid",
+  "tagline": "",
+  "genres": [
+    {
+      "id": 18,
+      "name": "드라마"
+    }
+  ],
+  "rating": 7.7,
+  "releaseDate": "2026-11-24",
+  "overview": "부상당한 네이비 씰 제이크는 소심하고 학교에 적응 못 하는 조카 마크의 멘토가 된다. 제이크는 군대 훈련 원칙을 바탕으로 고등학생이 될 마크에게 워리어 키드가 되는 법을 가르친다.",
+  "posterUrl": "https://media.themoviedb.org/t/p/w220_and_h330_face/zHBLZ4luqd6EvalSsG9l33rgsaX.jpg",
+  "backdropUrl": "https://media.themoviedb.org/t/p/w780/vOByLZRhCIIItlSlCT7bYbI9MYL.jpg",
+  "homepage": "https://tv.apple.com/kr/movie/umc.cmc.21vzhs44oeejdkoxenkcdmre0",
+  "runtime": 107
+}

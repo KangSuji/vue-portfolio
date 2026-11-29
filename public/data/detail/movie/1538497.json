@@ -6,31 +6,23 @@
   "tagline": "잠깐만... 이거 진짜 마법이야?",
   "genres": [
     {
-      "id": 12,
-      "name": "모험"
-    },
-    {
       "id": 16,
       "name": "애니메이션"
-    },
-    {
-      "id": 10751,
-      "name": "가족"
     },
     {
       "id": 14,
       "name": "판타지"
     },
     {
-      "id": 35,
-      "name": "코미디"
+      "id": 10751,
+      "name": "가족"
     }
   ],
-  "rating": 5,
+  "rating": 6.5,
   "releaseDate": "2026-11-25",
   "overview": "엄마에게도, 학교에서도 남들과 조금 다른 특별한(?) 아이로 불리는 소녀 ‘빌리’는 어느 날, 우연히 마법 제어 팔찌가 풀리면서 자신도 몰랐던 마법의 힘을 깨우게 되고 지금껏 본 적 없는 마녀들의 세계 ‘헥스’로 향하게 된다. 무엇이든 할 수 있고, 될 수 있는 세계 ‘헥스’에 빠져든 ‘빌리’. 하지만 자신의 정체를 둘러싼 예언과 엄마의 비밀을 알게 되고, 막강한 마법을 지닌 세력까지 ‘빌리’ 모녀를 위협하기 시작하는데… 과연 ‘빌리’는 자신에게 주어진 특별한 운명을 받아들이고 위기에 빠진 ‘헥스’와 엄마를 구할 수 있을까!",
   "posterUrl": "https://media.themoviedb.org/t/p/w220_and_h330_face/rgnSY4Yz3tm8gutVedML3d8UYWy.jpg",
-  "backdropUrl": "https://media.themoviedb.org/t/p/w780/eMcrgrIyeAgMHS5R9LltDnuxB5R.jpg",
+  "backdropUrl": "https://media.themoviedb.org/t/p/w780/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
   "homepage": "",
   "runtime": 110
 }

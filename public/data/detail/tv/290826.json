@@ -1,0 +1,21 @@
+{
+  "id": 290826,
+  "mediaType": "tv",
+  "title": "디그",
+  "originalTitle": "DIG",
+  "tagline": "",
+  "genres": [
+    {
+      "id": 35,
+      "name": "코미디"
+    }
+  ],
+  "rating": 5.9,
+  "releaseDate": "2026-11-23",
+  "overview": "그리스 남부의 한 발굴 현장, 여름 한철 유적을 캐는 고고학자들과 아르바이트 삼아 참여한 대학생들이 땀 흘리며 흙을 고른다. 은퇴를 입버릇처럼 말하는 베테랑 엘리스, 오랜만에 불쑥 돌아온 딜런, 교수의 조수로 처음 해외에 나온 패티, 유물 보존을 맡은 클레어까지 성격도 사정도 제각각인 네 사람이 한 팀이 된다. 그러던 어느 날 땅속에서 역사를 뒤흔들 만한 비밀이 드러나고, 그들은 자신도 모르는 사이 국제적인 음모의 한복판에 서게 된다. 발견을 공개할지, 자신들의 몫으로 삼을지 고민하는 사이 누군가 그들을 뒤쫓기 시작하는데, 그들은 이 비밀을 감추고 무사히 발굴을 끝낼 수 있을까?",
+  "posterUrl": "https://media.themoviedb.org/t/p/w220_and_h330_face/eyW6V0R0SzG3BqtYKhlZKGBaUCn.jpg",
+  "backdropUrl": "https://media.themoviedb.org/t/p/w780/apHJDHRa0LMtZlcMvKK74InRMfc.jpg",
+  "homepage": "https://www.peacocktv.com/stream-tv/dig",
+  "numberOfSeasons": 1,
+  "numberOfEpisodes": 10
+}

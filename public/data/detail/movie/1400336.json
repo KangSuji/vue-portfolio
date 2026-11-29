@@ -1,0 +1,24 @@
+{
+  "id": 1400336,
+  "mediaType": "movie",
+  "title": "미트 페어런츠 4",
+  "originalTitle": "Focker In-Law",
+  "tagline": "저마다 가족 같은 전통 하나는 있는 법",
+  "genres": [
+    {
+      "id": 35,
+      "name": "코미디"
+    },
+    {
+      "id": 10749,
+      "name": "로맨스"
+    }
+  ],
+  "rating": 7.1,
+  "releaseDate": "2026-11-21",
+  "overview": "전직 중앙정보국 요원인 깐깐한 장인 잭 번스의 혹독한 검증을 간신히 통과하고 평화를 되찾았던 그렉 포커. 세월이 흘러 어느덧 성인이 된 아들 헨리가 연방수사국 인질 협상가 출신의 당찬 여자친구 올리비아 존스를 집으로 데려오면서 조용하던 가족에게 다시금 파란이 일어난다. 헨리가 가족들 앞에서 올리비아에게 청혼하겠다고 폭탄선언을 하자, 사람의 심리를 교묘하게 조종하도록 훈련받은 그녀가 순진한 아들과는 전혀 어울리지 않는다고 판단한 그렉은 깊은 의심과 불안에 휩싸인다. 설상가상으로 장인인 잭마저 거침없는 성격의 올리비아를 유독 마음에 들어 하면서 집안의 분위기는 걷잡을 수 없는 혼란으로 치닫기 시작한다. 과거 자신이 그토록 두려워했던 강압적인 장인의 모습을 스스로 닮아가는 가운데, 그렉은 과연 아들의 결혼을 무사히 받아들일 수 있을까?",
+  "posterUrl": "https://media.themoviedb.org/t/p/w220_and_h330_face/2IfBmpzSuHzjThm2RxgYjIRCU11.jpg",
+  "backdropUrl": "https://media.themoviedb.org/t/p/w780/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
+  "homepage": "",
+  "runtime": 106
+}

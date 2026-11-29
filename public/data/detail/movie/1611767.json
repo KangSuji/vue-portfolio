@@ -1,0 +1,24 @@
+{
+  "id": 1611767,
+  "mediaType": "movie",
+  "title": "눈 속을 헤치며",
+  "originalTitle": "Clashing Through the Snow",
+  "tagline": "",
+  "genres": [
+    {
+      "id": 10749,
+      "name": "로맨스"
+    },
+    {
+      "id": 35,
+      "name": "코미디"
+    }
+  ],
+  "rating": 6.1,
+  "releaseDate": "2026-11-23",
+  "overview": "출판사의 라이벌 편집자 라이언 미첼과 해나 헨드릭스가 커리어를 지켜 줄 계약을 따내기 위해 크리스마스 시즌 동안 뉴욕으로 향하고, 폭설로 인해 함께 렌터카를 빌린다. 하지만 도로에서 사건이 이어지고 작은 시골 마을에 정차하면서 크리스마스의 온기가 두 사람의 치열했던 경쟁심을 녹이며 뜻밖의 감정으로 바꾸기 시작한다.",
+  "posterUrl": "https://media.themoviedb.org/t/p/w220_and_h330_face/p3DuJw7dWm7QCIaUBj78VQDzlu2.jpg",
+  "backdropUrl": "https://media.themoviedb.org/t/p/w780/b3MbHuttVNFZgGp3whfo6Pk3yYV.jpg",
+  "homepage": "",
+  "runtime": 110
+}

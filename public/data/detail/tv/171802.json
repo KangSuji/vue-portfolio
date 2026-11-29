@@ -1,0 +1,25 @@
+{
+  "id": 171802,
+  "mediaType": "tv",
+  "title": "블레이드 러너 2099",
+  "originalTitle": "Blade Runner 2099",
+  "tagline": "",
+  "genres": [
+    {
+      "id": 10765,
+      "name": "Sci-Fi & Fantasy"
+    },
+    {
+      "id": 18,
+      "name": "드라마"
+    }
+  ],
+  "rating": 5.8,
+  "releaseDate": "2026-11-24",
+  "overview": "도망자 신세에서 블레이드 러너가 된 코라는 죽음을 앞둔 리플리컨트 올웬과 손잡고, 재탄생한 로스앤젤레스에서 탈주자를 추적한다. 그 과정에서 두 사람은 위태로운 도시를 파멸시킬 수도 있는 진실을 마주하게 된다.",
+  "posterUrl": "https://media.themoviedb.org/t/p/w220_and_h330_face/rxMzKKWjBCoskUU5z4tBlez6Veb.jpg",
+  "backdropUrl": "https://media.themoviedb.org/t/p/w780/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
+  "homepage": "https://www.amazon.com/gp/video/detail/B0H8MGR6PV",
+  "numberOfSeasons": 1,
+  "numberOfEpisodes": 8
+}

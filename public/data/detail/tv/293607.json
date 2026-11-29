@@ -1,0 +1,25 @@
+{
+  "id": 293607,
+  "mediaType": "tv",
+  "title": "100일의 거짓말",
+  "originalTitle": "100일의 거짓말",
+  "tagline": "한 번만이라도 거짓말 아닌 진짜 얘기를 해봐요",
+  "genres": [
+    {
+      "id": 10759,
+      "name": "Action & Adventure"
+    },
+    {
+      "id": 18,
+      "name": "드라마"
+    }
+  ],
+  "rating": 9,
+  "releaseDate": "2026-10-10",
+  "overview": "1932년 경성, 소매치기로 살아가는 이가경은 식민지 조선을 떠나 미국에서 자유롭게 살겠다는 꿈을 품고 돈을 모은다. 독립운동 조직 구국단의 유소란과 얽힌 가경은 미국으로 갈 기회를 얻는 대가로 100일 동안 조선총독부에 잠입하는 거래를 받아들인다. 외국어 실력을 살려 통역관으로 위장 취업한 그녀에게 주어진 임무는 총독부 안의 기밀을 빼내는 것이다. 그런데 그곳에서 마주친 엘리트 통역관 김태웅은 구국단이 노리는 정무총감 사토 신이치의 양아들이다. 서로를 의심하며 가까워지는 두 사람 사이에 예상하지 못한 감정이 싹튼다. 정체를 숨겨야만 살아남을 수 있는 가경에게, 적의 아들을 향한 마음은 자유를 위한 계획마저 흔드는 변수가 된다.",
+  "posterUrl": "https://media.themoviedb.org/t/p/w220_and_h330_face/wf7l8ZfGGkOKcQGF3Htt5DDhBxD.jpg",
+  "backdropUrl": "https://media.themoviedb.org/t/p/w780/3SvKCITqMtjgPIhFBjRc4yTAc4H.jpg",
+  "homepage": "https://tvn.cjenm.com/ko/100-Days-of-Deception",
+  "numberOfSeasons": 1,
+  "numberOfEpisodes": 16
+}

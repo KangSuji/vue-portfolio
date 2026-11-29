@@ -1,0 +1,20 @@
+{
+  "id": 1480665,
+  "mediaType": "movie",
+  "title": "콰지모도, 파리의 영혼",
+  "originalTitle": "Quasimodo, l'âme de Paris",
+  "tagline": "",
+  "genres": [
+    {
+      "id": 18,
+      "name": "드라마"
+    }
+  ],
+  "rating": 6.7,
+  "releaseDate": "2026-11-27",
+  "overview": "1830년 7월 혁명 전야의 파리를 무대로 한 영화. 빅토르 위고 작품의 상징적인 캐릭터 콰지모도의 모티브가 되었다는 실존 인물의 삶이 새롭게 그려진다. 콜레라가 도시 전체로 퍼져 나가는 가운데, 그는 정치적 혼란과 이루어질 수 없는 사랑 사이에서 괴로워한다.",
+  "posterUrl": "https://media.themoviedb.org/t/p/w220_and_h330_face/nmU0n7AjgTY5GGvwFSQ9jHwyb3U.jpg",
+  "backdropUrl": "https://media.themoviedb.org/t/p/w780/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
+  "homepage": "",
+  "runtime": 106
+}

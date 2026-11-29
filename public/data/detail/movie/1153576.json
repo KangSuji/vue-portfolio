@@ -1,0 +1,24 @@
+{
+  "id": 1153576,
+  "mediaType": "movie",
+  "title": "스트리트 파이터",
+  "originalTitle": "Street Fighter",
+  "tagline": "라운드 1, 파이트!",
+  "genres": [
+    {
+      "id": 28,
+      "name": "액션"
+    },
+    {
+      "id": 14,
+      "name": "판타지"
+    }
+  ],
+  "rating": 6.4,
+  "releaseDate": "2026-10-13",
+  "overview": "1993년, 숙명의 라이벌 류와 켄은 미스터리한 여성 춘리의 제안으로 세계 최강의 파이터들이 모인 '월드 워리어 토너먼트'에 참여하게 된다. 라운드가 거듭될수록 두 사람은 목숨을 건 배틀 로얄 속에 숨겨진 거대한 음모의 실체를 마주하게 되는데…",
+  "posterUrl": "https://media.themoviedb.org/t/p/w220_and_h330_face/3EgtiR2ewNQxjJ1qizhDe4IrpPk.jpg",
+  "backdropUrl": "https://media.themoviedb.org/t/p/w780/zDE9hd1SG9695YncbZGjSf7Z9Jk.jpg",
+  "homepage": "",
+  "runtime": 120
+}

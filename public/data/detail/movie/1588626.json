@@ -1,0 +1,28 @@
+{
+  "id": 1588626,
+  "mediaType": "movie",
+  "title": "크리스마스에 홀리다",
+  "originalTitle": "In a Holidaze",
+  "tagline": "",
+  "genres": [
+    {
+      "id": 10749,
+      "name": "로맨스"
+    },
+    {
+      "id": 35,
+      "name": "코미디"
+    },
+    {
+      "id": 14,
+      "name": "판타지"
+    }
+  ],
+  "rating": 6.5,
+  "releaseDate": "2026-12-02",
+  "overview": "크리스마스 타임루프에 갇힌 메이. 자신이 진정으로 원하는 미래를 찾으려면 가족과의 휴가를 몇 번이고 되풀이하며 오랜 짝사랑 상대에게 마음을 고백해야 한다.",
+  "posterUrl": "https://media.themoviedb.org/t/p/w220_and_h330_face/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg",
+  "backdropUrl": "https://media.themoviedb.org/t/p/w780/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg",
+  "homepage": "",
+  "runtime": 107
+}

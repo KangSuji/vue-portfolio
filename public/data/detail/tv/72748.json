@@ -1,0 +1,29 @@
+{
+  "id": 72748,
+  "mediaType": "tv",
+  "title": "스트라이크",
+  "originalTitle": "Strike",
+  "tagline": "J.K 롤링 소설 원작!",
+  "genres": [
+    {
+      "id": 80,
+      "name": "범죄"
+    },
+    {
+      "id": 18,
+      "name": "드라마"
+    },
+    {
+      "id": 9648,
+      "name": "미스터리"
+    }
+  ],
+  "rating": 7.2,
+  "releaseDate": "2017-08-27",
+  "overview": "한 남자가 스트라이크를 찾아와 어릴 때 죽은 여자아이의 이야기를 하며 사건을 의뢰하는데, 동시에 들어온 한 정부 관료의 의뢰와 서로 맞물려 있다. 스트라이크와 로빈은 여자아이의 죽음을 풀어 두 의뢰를 모두 해결하려 하는데...",
+  "posterUrl": "https://media.themoviedb.org/t/p/w220_and_h330_face/mdOZcRbUQQeZc92xBfzSyXNLSXt.jpg",
+  "backdropUrl": "https://media.themoviedb.org/t/p/w780/x9yqsGeZjqmlCh5qVfhmFPp2kcH.jpg",
+  "homepage": "http://www.bbc.co.uk/programmes/b093ypxy",
+  "numberOfSeasons": 7,
+  "numberOfEpisodes": 24
+}

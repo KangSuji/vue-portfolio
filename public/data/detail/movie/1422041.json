@@ -1,0 +1,24 @@
+{
+  "id": 1422041,
+  "mediaType": "movie",
+  "title": "블랙 볼",
+  "originalTitle": "La bola negra",
+  "tagline": "",
+  "genres": [
+    {
+      "id": 18,
+      "name": "드라마"
+    },
+    {
+      "id": 10752,
+      "name": "전쟁"
+    }
+  ],
+  "rating": 7.8,
+  "releaseDate": "2026-09-25",
+  "overview": "1932년과 1937년, 그리고 2017년을 오가며 서로 연결된 세 게이 남성의 삶을 따라간다. 1932년에는 아버지의 뜻에 따라 지역 사교 클럽의 가입 심사대에 오르는 스무 살 청년이 있고, 1937년에는 내전의 한복판에서 비극적인 사랑이 피어오르며, 2017년에는 이 모든 이야기를 뒤늦게 추적하는 한 인물의 여정이 이어진다.",
+  "posterUrl": "https://media.themoviedb.org/t/p/w220_and_h330_face/t1azKLExwUxKj6v6m2L535evuRa.jpg",
+  "backdropUrl": "https://media.themoviedb.org/t/p/w780/bDsmYvrzto7xrEwqDpLC3SPhn9A.jpg",
+  "homepage": "",
+  "runtime": 159
+}

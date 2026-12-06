@@ -1,0 +1,29 @@
+{
+  "id": 294607,
+  "mediaType": "tv",
+  "title": "트리니티",
+  "originalTitle": "Trinity",
+  "tagline": "",
+  "genres": [
+    {
+      "id": 10768,
+      "name": "War & Politics"
+    },
+    {
+      "id": 18,
+      "name": "드라마"
+    },
+    {
+      "id": 80,
+      "name": "범죄"
+    }
+  ],
+  "rating": 5.8,
+  "releaseDate": "2026-12-01",
+  "overview": "투지 넘치는 해군 장교가 국방부 장관과 뜻밖의 인연을 맺으면서 전 세계를 위협하는 일련의 비밀을 파헤치기 시작한다. 그 비밀엔 어쩌면 장관도 연루됐을지 모른다.",
+  "posterUrl": "https://media.themoviedb.org/t/p/w220_and_h330_face/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
+  "backdropUrl": "https://media.themoviedb.org/t/p/w780/mlOTB1YfrXxDBxlZLwJWF5CG1GM.jpg",
+  "homepage": "https://www.netflix.com/title/81696435",
+  "numberOfSeasons": 1,
+  "numberOfEpisodes": 7
+}

@@ -1,0 +1,25 @@
+{
+  "id": 302987,
+  "mediaType": "tv",
+  "title": "기프트",
+  "originalTitle": "기프트",
+  "tagline": "너희, 야구가 하고 싶어?",
+  "genres": [
+    {
+      "id": 10765,
+      "name": "Sci-Fi & Fantasy"
+    },
+    {
+      "id": 18,
+      "name": "드라마"
+    }
+  ],
+  "rating": 2,
+  "releaseDate": "2026-12-05",
+  "overview": "불의의 사고 이후 남다른 능력이 생긴 프로팀 야구 코치가 아마추어 꼴찌 팀인 덕천고 야구부 감독으로 부임하면서 벌어지는 뜨겁고 치열하고 눈물나는 한 시즌의 이야기",
+  "posterUrl": "https://media.themoviedb.org/t/p/w220_and_h330_face/w3NxDgY72aQ8AphxUPGGH5rd2RV.jpg",
+  "backdropUrl": "https://media.themoviedb.org/t/p/w780/fZd9fYe0ie8nz81v8usjkEV88yU.jpg",
+  "homepage": "https://tvn.cjenm.com/ko/GIFT",
+  "numberOfSeasons": 1,
+  "numberOfEpisodes": 12
+}

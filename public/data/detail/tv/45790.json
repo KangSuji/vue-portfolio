@@ -1,0 +1,29 @@
+{
+  "id": 45790,
+  "mediaType": "tv",
+  "title": "죠죠의 기묘한 모험",
+  "originalTitle": "ジョジョの奇妙な冒険",
+  "tagline": "",
+  "genres": [
+    {
+      "id": 16,
+      "name": "애니메이션"
+    },
+    {
+      "id": 10759,
+      "name": "Action & Adventure"
+    },
+    {
+      "id": 10765,
+      "name": "Sci-Fi & Fantasy"
+    }
+  ],
+  "rating": 8.5,
+  "releaseDate": "2012-10-06",
+  "overview": "유서 깊은 죠스타 가문에 얽힌 기묘한 이야기를 아는가. 각기 다른 세상에서 애칭 '죠죠'를 공유하며 살아가는 주인공들. 시간적 공간적 배경은 달라도, 추구하는 가치는 다르지 않다. 악의 세력을 물리치고 정의가 이기는 세상을 만들라.",
+  "posterUrl": "https://media.themoviedb.org/t/p/w220_and_h330_face/9kav2ODiGILqV86XWSUn6g4KQq5.jpg",
+  "backdropUrl": "https://media.themoviedb.org/t/p/w780/l2gc2dPRUPe3bAfYCRTjc6uAMmB.jpg",
+  "homepage": "https://jojo-portal.com/anime/",
+  "numberOfSeasons": 6,
+  "numberOfEpisodes": 202
+}

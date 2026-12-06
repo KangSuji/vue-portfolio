@@ -3,7 +3,7 @@
   "mediaType": "movie",
   "title": "어벤져스: 둠스데이",
   "originalTitle": "Avengers: Doomsday",
-  "tagline": "",
+  "tagline": "어벤져스 사상 최대의 전투",
   "genres": [
     {
       "id": 878,
@@ -20,8 +20,8 @@
   ],
   "rating": 0,
   "releaseDate": "2026-12-16",
-  "overview": "모든 세계를 파멸로 몰아넣을 ‘닥터 둠’VS 이에 맞서는 새로운 ‘어벤져스’. 최고의 시네마틱 이벤트, 역대급 흥행 시리즈의 귀환! 천재 과학자 ‘빅터’에서 세상을 위협하는 절대적 존재로 거듭난 ‘닥터 둠’. 신의 경지에 오른 그의 등장과 함께 ‘둠’의 시대가 열리고 전 세계는 사상 초유의 위기에 직면한다. ‘닥터 둠’에 맞서기 위해 서로 다른 세계의 히어로들이 새로운 ‘어벤져스’로 다시 뭉치고 마침내 모두의 운명을 건 피할 수 없는 전쟁의 서막이 오르는데…",
-  "posterUrl": "https://media.themoviedb.org/t/p/w220_and_h330_face/nDdYEyqZy2YXe4FG05LK6in5PuW.jpg",
+  "overview": "천재 과학자 빅터에서 세상을 위협하는 절대적 존재로 거듭난 닥터 둠. 신의 경지에 오른 그의 등장과 함께 둠의 시대가 열리고 전 세계는 사상 초유의 위기에 직면한다. 닥터 둠에 맞서기 위해 서로 다른 세계의 히어로들이 새로운 어벤져스로 다시 뭉치고 마침내 모두의 운명을 건 피할 수 없는 전쟁의 서막이 오르는데…",
+  "posterUrl": "https://media.themoviedb.org/t/p/w220_and_h330_face/mD8CgHNL2T3jRyUJcHnRqUCrW1l.jpg",
   "backdropUrl": "https://media.themoviedb.org/t/p/w780/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
   "homepage": "",
   "runtime": 149

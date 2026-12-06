@@ -1,0 +1,32 @@
+{
+  "id": 1137888,
+  "mediaType": "movie",
+  "title": "가방을 든 남자",
+  "originalTitle": "The Man with the Bag",
+  "tagline": "",
+  "genres": [
+    {
+      "id": 10751,
+      "name": "가족"
+    },
+    {
+      "id": 35,
+      "name": "코미디"
+    },
+    {
+      "id": 28,
+      "name": "액션"
+    },
+    {
+      "id": 14,
+      "name": "판타지"
+    }
+  ],
+  "rating": 6.5,
+  "releaseDate": "2026-12-02",
+  "overview": "불량 엘프가 원한을 품고 산타의 상징적인 빨간 가방을 훔치면서 크리스마스가 위기에 처한다. 일 년 중 가장 중대한 밤이 코앞으로 다가오자, 산타는 '못된 아이 명단'에서 도둑을 한 명 영입한다. 그 도둑은 범죄에 도가 튼 괴짜들을 모으고 엘프와 순록의 도움을 받아 인생에서 가장 대담한 도둑질에 도전한다.",
+  "posterUrl": "https://media.themoviedb.org/t/p/w220_and_h330_face/jZc7WWrhmVgFQ7TaOCv04NzMgaM.jpg",
+  "backdropUrl": "https://media.themoviedb.org/t/p/w780/zSF3Rp1n4NRwI0tn91WXBJQxnXa.jpg",
+  "homepage": "https://www.primevideo.com/detail/0KNW7EGFPTSTAD0R3T05LT9JVU",
+  "runtime": 114
+}

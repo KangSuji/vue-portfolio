@@ -1,0 +1,29 @@
+{
+  "id": 124364,
+  "mediaType": "tv",
+  "title": "프롬",
+  "originalTitle": "FROM",
+  "tagline": "",
+  "genres": [
+    {
+      "id": 9648,
+      "name": "미스터리"
+    },
+    {
+      "id": 18,
+      "name": "드라마"
+    },
+    {
+      "id": 10765,
+      "name": "Sci-Fi & Fantasy"
+    }
+  ],
+  "rating": 8.5,
+  "releaseDate": "2022-02-20",
+  "overview": "미국 중부에 있는 악몽 같은 도시가 들어오는 모든 사람들을 함정에 빠뜨리고 있다. 주민들은 정상의식을 유지하고 탈출구를 찾기 위해 고군분투하고 있지만, 특히 해가 질 때 나오는 무서운 생물들을 포함한 주변 숲의 위협에서도 살아남아야 한다.",
+  "posterUrl": "https://media.themoviedb.org/t/p/w220_and_h330_face/wjaz71csFQWCvXkXDuIptfqwY7R.jpg",
+  "backdropUrl": "https://media.themoviedb.org/t/p/w780/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
+  "homepage": "https://www.mgmplus.com/series/from",
+  "numberOfSeasons": 4,
+  "numberOfEpisodes": 40
+}

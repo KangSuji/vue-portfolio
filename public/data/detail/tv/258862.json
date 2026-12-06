@@ -1,0 +1,25 @@
+{
+  "id": 258862,
+  "mediaType": "tv",
+  "title": "신의 구슬",
+  "originalTitle": "신의 구슬",
+  "tagline": "실패하면 돌아오지 말라",
+  "genres": [
+    {
+      "id": 18,
+      "name": "드라마"
+    },
+    {
+      "id": 10759,
+      "name": "Action & Adventure"
+    }
+  ],
+  "rating": 7.3,
+  "releaseDate": "2026-12-05",
+  "overview": "30년 가까이 지속되는 대몽 항전의 패색이 짙어가던 서기 1258년, 몽골의 대군이 또다시 고려로 침입해 왔다. 고려의 황제는 관세음보살이 의상대사에게 전해주었다는 호국의 보물(*고려판 성배)인 관음보주를 가져오라는 명을 내린다. 백성들의 항전 의지를 일깨울 마지막 희망을 찾기 위해, 야별초 최정예 전사들로 구성된 호송대는 어명을 받들어 강도를 떠난다. 그들은 적지나 다름없는 몽골군의 눈을 피하고, 초토화된 벌판을 지나 백두대간의 험산준령을 넘어야 하는 극한의 여정을 마주하게 된다. 육지에 도달한 호송대는 지금까지 알던 고려의 모습이라고는 할 수 없을 정도로 처참한 상황을 마주하게 되고, 숨 돌릴 틈도 없이 몽골군 최강의 부대에게 추격을 당하게 되는데…",
+  "posterUrl": "https://media.themoviedb.org/t/p/w220_and_h330_face/tBuaSpNvlRcHXbL5GonERovEFxR.jpg",
+  "backdropUrl": "https://media.themoviedb.org/t/p/w780/yc7xi4ajWRsgI8GE7h80Wi0pnLj.jpg",
+  "homepage": "https://tv.jtbc.co.kr/sacredjeuel",
+  "numberOfSeasons": 1,
+  "numberOfEpisodes": 14
+}

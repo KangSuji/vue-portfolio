@@ -1,0 +1,24 @@
+{
+  "id": 1078446,
+  "mediaType": "movie",
+  "title": "바이올런트 나잇 2",
+  "originalTitle": "Violent Night 2",
+  "tagline": "",
+  "genres": [
+    {
+      "id": 28,
+      "name": "액션"
+    },
+    {
+      "id": 35,
+      "name": "코미디"
+    }
+  ],
+  "rating": 7,
+  "releaseDate": "2026-12-02",
+  "overview": "",
+  "posterUrl": "https://media.themoviedb.org/t/p/w220_and_h330_face/7HPvgItDw9NgW3iy4tFRRuGNbuN.jpg",
+  "backdropUrl": "https://media.themoviedb.org/t/p/w780/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
+  "homepage": "",
+  "runtime": 110
+}

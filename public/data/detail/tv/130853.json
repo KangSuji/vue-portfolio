@@ -1,0 +1,25 @@
+{
+  "id": 130853,
+  "mediaType": "tv",
+  "title": "'나쁜 원숭이' - Bad Monkey",
+  "originalTitle": "Bad Monkey",
+  "tagline": "낙원의 그늘.",
+  "genres": [
+    {
+      "id": 35,
+      "name": "코미디"
+    },
+    {
+      "id": 80,
+      "name": "범죄"
+    }
+  ],
+  "rating": 7.2,
+  "releaseDate": "2024-08-13",
+  "overview": "관광객이 낚시하는 도중에 잘린 팔을 발견한 후, 전직 형사였던 플로리다주 남부 식당 검사관이 탐욕과 부패의 세계로 이끌린다. 그리고 물론, 원숭이도 나온다.",
+  "posterUrl": "https://media.themoviedb.org/t/p/w220_and_h330_face/7igWZ9gqCFBf17YEgpoSoR0PMtS.jpg",
+  "backdropUrl": "https://media.themoviedb.org/t/p/w780/p9pvP3f2e5IeR6HOwqwumEU38lh.jpg",
+  "homepage": "https://tv.apple.com/show/umc.cmc.2qoep59s6qukjonprttysfs8x",
+  "numberOfSeasons": 2,
+  "numberOfEpisodes": 20
+}

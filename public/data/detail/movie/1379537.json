@@ -1,0 +1,24 @@
+{
+  "id": 1379537,
+  "mediaType": "movie",
+  "title": "더 갤러리스트",
+  "originalTitle": "The Gallerist",
+  "tagline": "",
+  "genres": [
+    {
+      "id": 35,
+      "name": "코미디"
+    },
+    {
+      "id": 18,
+      "name": "드라마"
+    }
+  ],
+  "rating": 6.3,
+  "releaseDate": "2026-12-04",
+  "overview": "아트 바젤 마이애미 비치의 화려함 속에서 이혼의 상처와 재정난을 안고 버티는 신진 갤러리스트 폴리나 폴린스키는 데뷔 전시를 앞두고 마지막 기회를 맞는다. 조수의 조언에 마지못해 아트 인플루언서 댈턴 하드베리에게 신진 작가 스텔라 버지스의 솔로 쇼를 먼저 보여 주기로 하지만, 예상치 못한 사건으로 우연히 생겨 버린 시신이 그녀의 계획을 뒤흔든다. 폴리나는 그 시신을 전시의 중심 작품으로 둔갑시키기로 결심하고, 살아남기 위한 즉흥적인 선택은 곧 기만과 욕망이 얽힌 정교한 게임으로 번진다. 전시 개막 시간은 점점 다가오고 인플루언서와 경찰이 하나둘 모여드는데, 이 거짓말은 끝까지 감춰질 수 있을까?  \"완벽한 전시를 위해서라면, 무엇이든 작품이 된다\"",
+  "posterUrl": "https://media.themoviedb.org/t/p/w220_and_h330_face/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
+  "backdropUrl": "https://media.themoviedb.org/t/p/w780/wGhCtIvzi9GSV6v2WymX7GQfxuT.jpg",
+  "homepage": "",
+  "runtime": 89
+}

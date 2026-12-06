@@ -1,0 +1,32 @@
+{
+  "id": 1402181,
+  "mediaType": "movie",
+  "title": "씬",
+  "originalTitle": "சீன்",
+  "tagline": "",
+  "genres": [
+    {
+      "id": 35,
+      "name": "코미디"
+    },
+    {
+      "id": 10749,
+      "name": "로맨스"
+    },
+    {
+      "id": 80,
+      "name": "범죄"
+    },
+    {
+      "id": 28,
+      "name": "액션"
+    }
+  ],
+  "rating": 7.7,
+  "releaseDate": "2026-11-05",
+  "overview": "한 유능한 형사가 경찰 일을 떠나려 한다. 하지만 과거에 담당했던 연쇄 살인 사건이 수면 위로 떠오르자 이를 외면하지 못하고, 괴짜들로 구성된 팀의 도움을 받아 수사를 개시한다.",
+  "posterUrl": "https://media.themoviedb.org/t/p/w220_and_h330_face/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
+  "backdropUrl": "https://media.themoviedb.org/t/p/w780/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
+  "homepage": "",
+  "runtime": 149
+}

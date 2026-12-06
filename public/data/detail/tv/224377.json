@@ -1,0 +1,25 @@
+{
+  "id": 224377,
+  "mediaType": "tv",
+  "title": "해리 포터",
+  "originalTitle": "Harry Potter",
+  "tagline": "",
+  "genres": [
+    {
+      "id": 10765,
+      "name": "Sci-Fi & Fantasy"
+    },
+    {
+      "id": 10759,
+      "name": "Action & Adventure"
+    }
+  ],
+  "rating": 0,
+  "releaseDate": "2026-12-25",
+  "overview": "",
+  "posterUrl": "https://media.themoviedb.org/t/p/w220_and_h330_face/inT1KtYr3oBDucxmDTwbZdYdMUG.jpg",
+  "backdropUrl": "https://media.themoviedb.org/t/p/w780/kR99DOMt3L4eKhJxKUCmYVQPr2K.jpg",
+  "homepage": "https://www.harrypotter.com/series",
+  "numberOfSeasons": 1,
+  "numberOfEpisodes": 8
+}

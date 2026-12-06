@@ -1,0 +1,21 @@
+{
+  "id": 288672,
+  "mediaType": "tv",
+  "title": "오만과 편견",
+  "originalTitle": "Pride and Prejudice",
+  "tagline": "",
+  "genres": [
+    {
+      "id": 18,
+      "name": "드라마"
+    }
+  ],
+  "rating": 5.8,
+  "releaseDate": "2026-12-03",
+  "overview": "엘리자베스 베넷과 다아시 씨. 두 사람 사이의 성급했던 첫인상이 점점 깊은 감정으로 변해간다. 고전 명작을 원작에 충실하면서도 신선하게 각색한 작품.",
+  "posterUrl": "https://media.themoviedb.org/t/p/w220_and_h330_face/hWBRvMSkuSlcTwmL06EfOYcI6d8.jpg",
+  "backdropUrl": "https://media.themoviedb.org/t/p/w780/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
+  "homepage": "https://www.netflix.com/title/81737965",
+  "numberOfSeasons": 1,
+  "numberOfEpisodes": 6
+}

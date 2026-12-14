@@ -1,0 +1,24 @@
+{
+  "id": 1625106,
+  "mediaType": "movie",
+  "title": "페르마프로스트",
+  "originalTitle": "Permafrost",
+  "tagline": "",
+  "genres": [
+    {
+      "id": 28,
+      "name": "액션"
+    },
+    {
+      "id": 35,
+      "name": "코미디"
+    }
+  ],
+  "rating": 6.8,
+  "releaseDate": "2026-12-10",
+  "overview": "치명적인 바이러스가 범죄자의 수중에 들어간다. 스톡홀름의 노벨상 시상식에서 벌어질 습격을 막기 위해 상극인 두 경찰이 마지못해 팀을 이룬다.",
+  "posterUrl": "https://media.themoviedb.org/t/p/w220_and_h330_face/oC0klFKBs9KqSWSslMWW7OEJxJA.jpg",
+  "backdropUrl": "https://media.themoviedb.org/t/p/w780/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
+  "homepage": "",
+  "runtime": 105
+}

@@ -1,0 +1,32 @@
+{
+  "id": 1401586,
+  "mediaType": "movie",
+  "title": "수퍼 소닉 4",
+  "originalTitle": "Sonic the Hedgehog 4",
+  "tagline": "",
+  "genres": [
+    {
+      "id": 35,
+      "name": "코미디"
+    },
+    {
+      "id": 28,
+      "name": "액션"
+    },
+    {
+      "id": 10751,
+      "name": "가족"
+    },
+    {
+      "id": 878,
+      "name": "SF"
+    }
+  ],
+  "rating": 0,
+  "releaseDate": "2027-03-11",
+  "overview": "",
+  "posterUrl": "https://media.themoviedb.org/t/p/w220_and_h330_face/d3YpWUxLr2cTUTjIDfeOchw4nO9.jpg",
+  "backdropUrl": "https://media.themoviedb.org/t/p/w780/2My6vTecuabZhyIQh9VFBvpz97x.jpg",
+  "homepage": "",
+  "runtime": 0
+}

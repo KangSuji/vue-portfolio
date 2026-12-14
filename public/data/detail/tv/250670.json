@@ -1,0 +1,21 @@
+{
+  "id": 250670,
+  "mediaType": "tv",
+  "title": "맥스턴 홀 - 너와 나의 세계",
+  "originalTitle": "Maxton Hall – Die Welt zwischen uns",
+  "tagline": "",
+  "genres": [
+    {
+      "id": 18,
+      "name": "드라마"
+    }
+  ],
+  "rating": 8.3,
+  "releaseDate": "2024-05-09",
+  "overview": "맥스턴 홀 사립 학교에서 루비는 우연히 엄청난 비밀을 목격한다. 거만한 재벌 2세인 제임스 보퍼트는 어쩔 수 없이 뛰어난 장학생 루비의 입을 막으려 한다. 티격태격하던 두 사람 사이에는 묘한 불꽃이 튀게 되는데...",
+  "posterUrl": "https://media.themoviedb.org/t/p/w220_and_h330_face/7ZHuCH5fo6Bi0AnSucBwdRP6kdw.jpg",
+  "backdropUrl": "https://media.themoviedb.org/t/p/w780/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg",
+  "homepage": "https://www.amazon.de/dp/B0CVYLJFD3",
+  "numberOfSeasons": 3,
+  "numberOfEpisodes": 18
+}

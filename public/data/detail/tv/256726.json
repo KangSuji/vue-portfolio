@@ -1,0 +1,21 @@
+{
+  "id": 256726,
+  "mediaType": "tv",
+  "title": "천천히 강렬하게",
+  "originalTitle": "천천히 강렬하게",
+  "tagline": "그래도 망가지지 않고 끝까지.",
+  "genres": [
+    {
+      "id": 18,
+      "name": "드라마"
+    }
+  ],
+  "rating": 7,
+  "releaseDate": "2026-12-11",
+  "overview": "야만과 폭력의 시대에도 누군가는 꿈을 꾸었다. 1960~80년대 한국 연예계, 자신의 전부를 걸고 성공을 향해 달렸던 사람들. 세상을 견디고 눈물을 삼키며 찬란하게 빛났던 그들의 이야기가 펼쳐진다.",
+  "posterUrl": "https://media.themoviedb.org/t/p/w220_and_h330_face/uRU07zZ0UtyJLXMRej5OPH07cXe.jpg",
+  "backdropUrl": "https://media.themoviedb.org/t/p/w780/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg",
+  "homepage": "https://www.netflix.com/title/81987919",
+  "numberOfSeasons": 1,
+  "numberOfEpisodes": 22
+}

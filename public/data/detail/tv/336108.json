@@ -1,0 +1,25 @@
+{
+  "id": 336108,
+  "mediaType": "tv",
+  "title": "그리프터스",
+  "originalTitle": "Rauls",
+  "tagline": "",
+  "genres": [
+    {
+      "id": 18,
+      "name": "드라마"
+    },
+    {
+      "id": 80,
+      "name": "범죄"
+    }
+  ],
+  "rating": 5.9,
+  "releaseDate": "2026-12-09",
+  "overview": "가난에 허덕이는 것도, 가족이 진 빚에 시달리는 것도 지긋지긋한 가브리에우. 온라인 사기로 호화로운 생활을 누리는 그리프터 친구들을 보며 자신도 그 무리에 합류하고 싶은 유혹을 느낀다.",
+  "posterUrl": "https://media.themoviedb.org/t/p/w220_and_h330_face/m25iRuAwxnYTEBVdOH1h5c2V0gg.jpg",
+  "backdropUrl": "https://media.themoviedb.org/t/p/w780/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg",
+  "homepage": "https://www.netflix.com/title/81942854",
+  "numberOfSeasons": 1,
+  "numberOfEpisodes": 8
+}

@@ -1,0 +1,25 @@
+{
+  "id": 270596,
+  "mediaType": "tv",
+  "title": "존베네 램지 살인 사건",
+  "originalTitle": "The Murder of JonBenét Ramsey",
+  "tagline": "",
+  "genres": [
+    {
+      "id": 18,
+      "name": "드라마"
+    },
+    {
+      "id": 80,
+      "name": "범죄"
+    }
+  ],
+  "rating": 7.4,
+  "releaseDate": "2026-12-10",
+  "overview": "딸이 살해당한 후, 비탄 속에서 세간의 의심 어린 시선까지 감당해야 했던 패치와 존 램지 부부. 갈등이 깊어지고 언론의 취재 경쟁이 과열되는 가운데, 허점 많은 수사는 좀처럼 진전이 없다.",
+  "posterUrl": "https://media.themoviedb.org/t/p/w220_and_h330_face/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
+  "backdropUrl": "https://media.themoviedb.org/t/p/w780/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg",
+  "homepage": "https://www.netflix.com/title/82925778",
+  "numberOfSeasons": 1,
+  "numberOfEpisodes": 6
+}

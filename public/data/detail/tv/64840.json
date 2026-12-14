@@ -1,0 +1,33 @@
+{
+  "id": 64840,
+  "mediaType": "tv",
+  "title": "시그널",
+  "originalTitle": "시그널",
+  "tagline": "우리의 시간은 이어져있다",
+  "genres": [
+    {
+      "id": 80,
+      "name": "범죄"
+    },
+    {
+      "id": 9648,
+      "name": "미스터리"
+    },
+    {
+      "id": 10765,
+      "name": "Sci-Fi & Fantasy"
+    },
+    {
+      "id": 18,
+      "name": "드라마"
+    }
+  ],
+  "rating": 8.1,
+  "releaseDate": "2016-01-22",
+  "overview": "현재의 형사들과 과거의 형사가 낡은 무전기로 교감을 나누며 장기 미제사건을 다시 파헤친다. 본의 아니게 연예인 스토킹 혐의로 경찰조사를 받게 된 해영은, 그날 밤 경찰서 한 구석에서 낡은 무전기 하나를 발견한다. 무전기를 통해 해영에게 말을 건네는 이재한이라는 이름의 형사. 놀랍게도 그 사람은 15년 동안 미제로 남아있던 김윤정 유괴사건에 대한 단서를 가르쳐주는데...",
+  "posterUrl": "https://media.themoviedb.org/t/p/w220_and_h330_face/mB6FlHFK0A4DPyuGTrlM4QgEkIH.jpg",
+  "backdropUrl": "https://media.themoviedb.org/t/p/w780/qjHOXzsHcsuZBgdlcKiJzHXKGmx.jpg",
+  "homepage": "https://tvn.cjenm.com/ko/Signal",
+  "numberOfSeasons": 2,
+  "numberOfEpisodes": 24
+}

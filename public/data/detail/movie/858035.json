@@ -1,0 +1,24 @@
+{
+  "id": 858035,
+  "mediaType": "movie",
+  "title": "클라라와 태양",
+  "originalTitle": "Klara and the Sun",
+  "tagline": "",
+  "genres": [
+    {
+      "id": 878,
+      "name": "SF"
+    },
+    {
+      "id": 18,
+      "name": "드라마"
+    }
+  ],
+  "rating": 6.1,
+  "releaseDate": "2026-10-21",
+  "overview": "자신을 받아줄 가정을 꿈꾸는 ‘인공지능 친구’ 클라라는 상처를 간직한 소녀 조시를 만나 특별한 유대감을 쌓아간다. 클라라의 순수한 시선과 한결같은 헌신은 상실의 아픔을 겪은 조시와 가족에게 조금씩 치유와 희망을 가져온다.",
+  "posterUrl": "https://media.themoviedb.org/t/p/w220_and_h330_face/xqovj2p6HRsgHxN81qYAYF4StgM.jpg",
+  "backdropUrl": "https://media.themoviedb.org/t/p/w780/wxggaclXGNdO0U8u8zd8Vn0A5lV.jpg",
+  "homepage": "",
+  "runtime": 117
+}

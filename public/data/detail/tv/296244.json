@@ -1,0 +1,29 @@
+{
+  "id": 296244,
+  "mediaType": "tv",
+  "title": "프리스코 킹",
+  "originalTitle": "Frisco King",
+  "tagline": "",
+  "genres": [
+    {
+      "id": 80,
+      "name": "범죄"
+    },
+    {
+      "id": 18,
+      "name": "드라마"
+    },
+    {
+      "id": 35,
+      "name": "코미디"
+    }
+  ],
+  "rating": 8.6,
+  "releaseDate": "2026-12-18",
+  "overview": "",
+  "posterUrl": "https://media.themoviedb.org/t/p/w220_and_h330_face/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
+  "backdropUrl": "https://media.themoviedb.org/t/p/w780/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
+  "homepage": "https://www.paramountplus.com/shows/frisco-king",
+  "numberOfSeasons": 1,
+  "numberOfEpisodes": 8
+}

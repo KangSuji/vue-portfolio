@@ -1,0 +1,28 @@
+{
+  "id": 1389765,
+  "mediaType": "movie",
+  "title": "배트맨: 나이트폴 파트 2",
+  "originalTitle": "Batman: Knightfall Part 2: Knightquest",
+  "tagline": "",
+  "genres": [
+    {
+      "id": 16,
+      "name": "애니메이션"
+    },
+    {
+      "id": 28,
+      "name": "액션"
+    },
+    {
+      "id": 12,
+      "name": "모험"
+    }
+  ],
+  "rating": 8,
+  "releaseDate": "2026-12-15",
+  "overview": "",
+  "posterUrl": "https://media.themoviedb.org/t/p/w220_and_h330_face/rS1v2H1q78oW5Q4oyudbvFmTWxx.jpg",
+  "backdropUrl": "https://media.themoviedb.org/t/p/w780/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg",
+  "homepage": "",
+  "runtime": 76
+}

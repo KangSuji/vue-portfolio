@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-14T07:28:07.177Z",
-  "baseDate": "2026-12-14",
+  "generatedAt": "2026-12-20T21:14:16.932Z",
+  "baseDate": "2026-12-21",
   "movies": {
     "monthlyCounts": {
       "current": [
-        73,
+        77,
         49,
         47,
-        63,
+        62,
         53,
         47,
         50,
@@ -19,7 +19,7 @@
         47
       ],
       "prev": [
-        64,
+        66,
         50,
         51,
         60,
@@ -34,14 +34,14 @@
       ]
     },
     "yearToDateCounts": {
-      "current": 667,
-      "prev": 719
+      "current": 674,
+      "prev": 733
     },
     "genreCounts": [
       {
         "id": 18,
         "name": "드라마",
-        "count": 280
+        "count": 284
       },
       {
         "id": 16,
@@ -51,27 +51,27 @@
       {
         "id": 35,
         "name": "코미디",
-        "count": 106
+        "count": 107
       },
       {
         "id": 99,
         "name": "다큐멘터리",
-        "count": 101
+        "count": 100
       },
       {
         "id": 53,
         "name": "스릴러",
-        "count": 90
+        "count": 91
       },
       {
         "id": 10402,
         "name": "음악",
-        "count": 88
+        "count": 87
       },
       {
         "id": 28,
         "name": "액션",
-        "count": 85
+        "count": 86
       },
       {
         "id": 14,
@@ -81,12 +81,12 @@
       {
         "id": 12,
         "name": "모험",
-        "count": 72
+        "count": 73
       },
       {
         "id": 27,
         "name": "공포",
-        "count": 68
+        "count": 69
       },
       {
         "id": 10749,
@@ -94,14 +94,14 @@
         "count": 65
       },
       {
+        "id": 878,
+        "name": "SF",
+        "count": 60
+      },
+      {
         "id": 10751,
         "name": "가족",
         "count": 59
-      },
-      {
-        "id": 878,
-        "name": "SF",
-        "count": 57
       },
       {
         "id": 80,
@@ -140,8 +140,8 @@
         "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/mD8CgHNL2T3jRyUJcHnRqUCrW1l.jpg",
         "description": "천재 과학자 빅터에서 세상을 위협하는 절대적 존재로 거듭난 닥터 둠. 신의 경지에 오른 그의 등장과 함께 둠의 시대가 열리고 전 세계는 사상 초유의 위기에 직면한다. 닥터 둠에 맞서기 위해 서로 다른 세계의 히어로들이 새로운 어벤져스로 다시 뭉치고 마침내 모두의 운명을 건 피할 수 없는 전쟁의 서막이 오르는데…",
         "releaseDate": "2026-12-15",
-        "rating": 8,
-        "popularity": 410.705
+        "rating": 6.7,
+        "popularity": 1780.7001
       },
       {
         "id": 1170608,
@@ -150,48 +150,18 @@
         "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/9gbBQGNb9q5HEEbU69uyxcwR1r.jpg",
         "description": "절대 권력을 상속받은 폴이 피할 수 없는 운명을 선택하며 마주하게 되는 거대한 전쟁과 갈등을 그린 액션 블록버스터",
         "releaseDate": "2026-12-15",
-        "rating": 5.6,
-        "popularity": 147.1362
+        "rating": 7.4,
+        "popularity": 414.7741
       },
       {
-        "id": 1400940,
+        "id": 940009,
         "mediaType": "movie",
-        "title": "클레이페이스",
-        "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/LSGpoSAlitss0KOvVakkeUToZo.jpg",
-        "description": "할리우드의 주연 배우로 유명 영화제 수상을 눈 앞에 두며 꿈을 이루기 직전인 ‘맷 헤이건’. 그러나 한 순간의 실수로 범죄 조직의 타겟이 되어 얼굴이 처참하게 훼손되며 그의 빛나던 인생은 하루 아침에 비극으로 뒤바뀐다. 커리어도, 사람들도 모두 잃은 ‘맷’은 과학자 ‘닥터 케이틀린’의 미완성 최첨단 나노 기술에 마지막 희망을 걸고 기적적으로 예전의 얼굴을 되찾는 데 성공하지만 기쁨도 잠시 그의 몸에는 인간의 형체마저 무너뜨리는 끔찍한 변화가 시작된다. 또한 자신을 공격한 범죄 조직에 연루된 자들의 정체를 알게 되자 걷잡을 수 없는 분노에 사로잡힌 ‘맷’은 자신의 모든 것을 빼앗아간 이들을 향한 처절한 복수에 나서는데...",
-        "releaseDate": "2026-10-19",
-        "rating": 7.7,
-        "popularity": 224.6656
-      },
-      {
-        "id": 791523,
-        "mediaType": "movie",
-        "title": "와일드우드",
-        "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/31ZIoqUppTo6k0TVCxTJ5k701LU.jpg",
-        "description": "어린 남동생이 까마귀 떼에게 납치되자, 당차고 고집 센 십 대 소녀 프루는 동생을 되찾기 위해 필사적인 구출 작전에 나선다. 그녀가 향한 곳은 오리건주 포틀랜드 너머에 숨겨진 금단의 숲, ‘와일드우드’. 이곳은 말을 하는 동물들과 무법자들, 신비로운 존재들이 살아가는 낯선 세계다. 프루는 어딘가 어설프지만 충직한 친구 커티스와 함께 숲속으로 들어가고, 동생을 찾아 헤매는 과정에서 서로 대립하는 여러 세력과 마주한다. 한편, 어린 아들을 잃은 슬픔과 집착에 사로잡힌 마녀 알렉산드라는 아들을 되찾기 위해 숲 전체를 위협하는 위험한 계획을 추진하고 있다. 점차 와일드우드의 운명을 둘러싼 거대한 갈등에 휘말린 프루와 커티스. 동생을 구하기 위한 여정은 숲의 미래를 지키기 위한 모험으로 확대되고, 프루는 그 과정에서 자신도 미처 알지 못했던 용기와 내면의 힘을 발견하게 된다. 소중한 가족과 위기에 처한 와일드우드를 지키기 위해, 프루는 자신의 모든 것을 건 선택을 해야 한다.",
-        "releaseDate": "2026-10-22",
-        "rating": 8.3,
-        "popularity": 119.8786
-      },
-      {
-        "id": 1515392,
-        "mediaType": "movie",
-        "title": "배드 데이",
-        "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/3fyvYNmYKlMBscYnmlMJ5BaXyAQ.jpg",
-        "description": "인생 최악의 파란만장한 하루를 보내게 된 싱글맘 조이가 딸과 한 작은 약속을 지키려고 안간힘을 쓴다. 카메론 디아즈 주연의 코미디 영화.",
-        "releaseDate": "2026-12-11",
-        "rating": 6.2,
-        "popularity": 188.8364
-      },
-      {
-        "id": 1437511,
-        "mediaType": "movie",
-        "title": "은행 털이 가이드",
-        "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
-        "description": "피츠버그의 한 은행에 들이닥친 강도가 임신한 손님에게 다가가더니, 태어날 아이의 대학 등록금에 보태라며 지폐 한 뭉치를 쥐여 준다. 그날의 범행을 직접 찍고 편집해 유튜브에 올린 건 다름 아닌 강도들, 늑대 가면을 쓴 라이언과 그의 동료들이다. 석 달 동안 턴 은행은 열다섯 곳, 이들의 채널에 쌓인 조회 수는 9억 회. 시청자들은 훔친 돈으로 동네 쉼터를 돕는 강도들에게 환호하지만, FBI 요원 존 웨스트는 영상을 몇 번이나 돌려 봐도 가면 뒤의 얼굴을 알아낼 수가 없다. 웨스트는 가택 연금 중인 소프트웨어 개발자 레이건 가드너를 찾아가 수사를 도와주면 자유를 되찾게 해 주겠다고 제안한다. 두 사람이 라이언의 행방을 쫓는 사이, 다른 도시에서도 그의 영상을 보던 사람들이 하나둘 직접 은행을 털기 시작하는데...",
-        "releaseDate": "2026-11-10",
-        "rating": 6.6,
-        "popularity": 123.2957
+        "title": "레이 건",
+        "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/cYnxwYJjtHp1wPUlQncGElz47PO.jpg",
+        "description": "1939년을 배경으로 한 대체 미래의 거대 도시 메트로피아. 기계와 로봇이 탐정업을 주도하는 시대에 보기 드문 인간 사립탐정 레이 건은 외계인 조수 아이라와 함께 인기 스타 비너스 노바가 얽힌 의문의 살인 사건을 파헤친다.",
+        "releaseDate": "2026-12-02",
+        "rating": 8,
+        "popularity": 136.2251
       },
       {
         "id": 969681,
@@ -201,7 +171,17 @@
         "description": "4년 전 소중한 사람들을 지키기 위해 모두의 기억에서 사라진 피터 파커. 친절한 이웃 스파이더맨으로서 뉴욕을 지키며 고독한 삶을 살아가던 피터는 어느 날, 예상치 못한 DNA 변이로 인해 통제 불가능한 힘에 사로잡히고 그의 진짜 정체를 알고 있는 적까지 마주하게 된다. 타인의 의식을 조종하는 정체불명의 존재로 인해 모두가 피터를 노리는 적이 될 수 있는 혼란 속에서 피터는 다시 위협에 빠진 MJ와 모두를 지키기 위해 스파이더맨으로 그들 앞에 서게 되는데...",
         "releaseDate": "2026-07-29",
         "rating": 8.4,
-        "popularity": 204.1415
+        "popularity": 246.5561
+      },
+      {
+        "id": 1286656,
+        "mediaType": "movie",
+        "title": "아이 플레이 록키",
+        "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/r5hUJFz3oP6sRbSTTpZHcR5R3nr.jpg",
+        "description": "1970년대 뉴욕, 무명 배우 실베스터는 오디션마다 '깡패 2' 같은 단역만 전전하다 집세를 내지 못해 거리에서 잠을 청하는 신세가 된다. 극장 매표소에서 만난 사샤는 원하는 배역이 없다면 직접 써 보라고 권하고, 두 사람은 함께 로스앤젤레스로 떠난다. 주차 요원으로 일하며 원고를 쓰던 어느 밤, 술집 TV 속에서 모두가 금세 쓰러지리라 여긴 무명 복서가 챔피언을 상대로 15라운드를 버텨 낸다. 그 길로 사흘 밤낮을 매달려 완성한 시나리오가 바로 '록키'. 제작자들은 원고에 반해 몸값을 계속 올려 부르지만, 실베스터가 내건 조건은 록키를 자신이 연기한다는 것 하나뿐이다. 끝내 고집을 꺾지 못한 제작진이 내민 계약서에는 촬영이 하루라도 밀리면 언제든 주연을 갈아 치울 수 있다는 조항이 붙어 있는데...  \"각본을 쓴 순간, 그는 이미 링 위에 올라 있었다\"",
+        "releaseDate": "2026-11-06",
+        "rating": 8.1,
+        "popularity": 96.2025
       },
       {
         "id": 1368337,
@@ -211,87 +191,117 @@
         "description": "10년간 이어진 트로이 전쟁을 승리로 이끈 영웅 '오디세우스'는 왕의 부재를 틈타 침탈과 권력 다툼이 벌어진 왕국에서 그를 기다리고 있는 아내 '페넬로페'와 아들 '텔레마코스'에게 돌아가기 위한 여정에 나선다. 그러나 신들의 분노를 산 그의 귀환 앞에는 거대한 폭풍과 괴물들, 그리고 거스를 수 없는 운명의 시련이 기다리고 있는데…",
         "releaseDate": "2026-07-15",
         "rating": 8,
-        "popularity": 204.5979
+        "popularity": 137.3762
+      },
+      {
+        "id": 1515392,
+        "mediaType": "movie",
+        "title": "배드 데이",
+        "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
+        "description": "인생 최악의 파란만장한 하루를 보내게 된 싱글맘 조이가 딸과 한 작은 약속을 지키려고 안간힘을 쓴다. 카메론 디아즈 주연의 코미디 영화.",
+        "releaseDate": "2026-12-11",
+        "rating": 6.2,
+        "popularity": 116.535
       },
       {
         "id": 1623160,
         "mediaType": "movie",
         "title": "타인의 이름으로",
-        "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/90DQ2n1DbTsJSYowJAVynB0Kmtd.jpg",
+        "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/wCPh8HMAxXkcfvE5os2CR92qM2k.jpg",
         "description": "크리스마스이브 아침. 한 남자가 경찰서를 찾아가 두 명 어쩌면 세 명을 살해했다고 자백한다. 하지만 남자의 자백 뒤에는 답하기 더 어려운 의문이 남는다. 왜 하필 지금 자수하기로 했을까? 자백을 통해 무엇을 얻으려는 것일까? 여기서부터 남자의 이야기는 모든 상식을 뒤엎는, 종결된 듯 보였던 또 다른 사건과 얽히기 시작한다.",
         "releaseDate": "2026-12-11",
-        "rating": 8,
-        "popularity": 98.9949
+        "rating": 7.9,
+        "popularity": 175.2142
       },
       {
-        "id": 858035,
+        "id": 1381273,
         "mediaType": "movie",
-        "title": "클라라와 태양",
-        "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/xqovj2p6HRsgHxN81qYAYF4StgM.jpg",
-        "description": "자신을 받아줄 가정을 꿈꾸는 ‘인공지능 친구’ 클라라는 상처를 간직한 소녀 조시를 만나 특별한 유대감을 쌓아간다. 클라라의 순수한 시선과 한결같은 헌신은 상실의 아픔을 겪은 조시와 가족에게 조금씩 치유와 희망을 가져온다.",
-        "releaseDate": "2026-10-21",
-        "rating": 6.1,
-        "popularity": 55.4224
+        "title": "페이퍼 타이거",
+        "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
+        "description": "1986년 뉴욕 퀸스. 두 아들을 아이비리그에 보내고 싶은 엔지니어 어윈과 값비싼 이혼 소송에 쫓기는 전직 경찰 게리, 두 형제는 모두 돈이 절실하다. 형의 인맥과 동생의 기술로 부두의 러시아 이민자 업체들에 환경 규제 자문을 해 주자는 게리의 제안은 그럴듯했다. 하지만 아들들에게 일터를 보여 주려 밤중에 그곳을 다시 찾은 어윈은 불법 투기를 준비하는 광경을 목격하고, 아이들과 함께 협박을 당한다. 업체의 주인인 마피아 보스 보고야비치는 어윈을 건드리지 않는 대가로 게리에게 자기 밑에서 일하라고 요구하고, 뇌물 한 푼 받지 않던 게리는 돈으로 끝내자며 버틴다. 그리고 며칠 뒤, 누군가 한밤중에 어윈의 집에 숨어들어 가구를 옮겨 놓고 잠든 가족을 찍은 사진까지 남긴 채 사라지는데...  \"종이 호랑이라 비웃는 사이, 발톱은 이미 아이들 머리맡에 닿아 있었다\"",
+        "releaseDate": "2026-11-13",
+        "rating": 7.1,
+        "popularity": 70.9755
       },
       {
-        "id": 1625106,
+        "id": 1400940,
         "mediaType": "movie",
-        "title": "페르마프로스트",
-        "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/oC0klFKBs9KqSWSslMWW7OEJxJA.jpg",
-        "description": "치명적인 바이러스가 범죄자의 수중에 들어간다. 스톡홀름의 노벨상 시상식에서 벌어질 습격을 막기 위해 상극인 두 경찰이 마지못해 팀을 이룬다.",
-        "releaseDate": "2026-12-10",
-        "rating": 6.8,
-        "popularity": 53.1647
+        "title": "클레이페이스",
+        "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/LSGpoSAlitss0KOvVakkeUToZo.jpg",
+        "description": "할리우드의 주연 배우로 유명 영화제 수상을 눈 앞에 두며 꿈을 이루기 직전인 ‘맷 헤이건’. 그러나 한 순간의 실수로 범죄 조직의 타겟이 되어 얼굴이 처참하게 훼손되며 그의 빛나던 인생은 하루 아침에 비극으로 뒤바뀐다. 커리어도, 사람들도 모두 잃은 ‘맷’은 과학자 ‘닥터 케이틀린’의 미완성 최첨단 나노 기술에 마지막 희망을 걸고 기적적으로 예전의 얼굴을 되찾는 데 성공하지만 기쁨도 잠시 그의 몸에는 인간의 형체마저 무너뜨리는 끔찍한 변화가 시작된다. 또한 자신을 공격한 범죄 조직에 연루된 자들의 정체를 알게 되자 걷잡을 수 없는 분노에 사로잡힌 ‘맷’은 자신의 모든 것을 빼앗아간 이들을 향한 처절한 복수에 나서는데...",
+        "releaseDate": "2026-10-19",
+        "rating": 7.7,
+        "popularity": 122.6972
       },
       {
-        "id": 1379537,
+        "id": 1117898,
         "mediaType": "movie",
-        "title": "더 갤러리스트",
-        "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
-        "description": "아트 바젤 마이애미 비치의 화려함 속에서 이혼의 상처와 재정난을 안고 버티는 신진 갤러리스트 폴리나 폴린스키는 데뷔 전시를 앞두고 마지막 기회를 맞는다. 조수의 조언에 마지못해 아트 인플루언서 댈턴 하드베리에게 신진 작가 스텔라 버지스의 솔로 쇼를 먼저 보여 주기로 하지만, 예상치 못한 사건으로 우연히 생겨 버린 시신이 그녀의 계획을 뒤흔든다. 폴리나는 그 시신을 전시의 중심 작품으로 둔갑시키기로 결심하고, 살아남기 위한 즉흥적인 선택은 곧 기만과 욕망이 얽힌 정교한 게임으로 번진다. 전시 개막 시간은 점점 다가오고 인플루언서와 경찰이 하나둘 모여드는데, 이 거짓말은 끝까지 감춰질 수 있을까?  \"완벽한 전시를 위해서라면, 무엇이든 작품이 된다\"",
-        "releaseDate": "2026-12-04",
-        "rating": 6.1,
-        "popularity": 43.1403
+        "title": "모자 쓴 고양이",
+        "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/lgLg6T1kv7fjfANRNM1QSvPKDJM.jpg",
+        "description": "이제껏 본 적 없는 ‘씽’나는 ‘냥’리법석이 펼쳐진다! 기상천외한 마법으로 소동을 일으키는 ‘모자 쓴 고양이’에게 주어진 특급 임무! 잃어버린 ‘돌림시계’를 되찾기 위해 떠나는 새로운 모험! 상상력과 영감을 담당하는 비밀 기관 I.I.I.I.의 요원인 ‘모자 쓴 고양이’는 새로운 동네로 이사한 뒤 적응에 힘들어하는 남매 ‘가비’와 ‘세바스찬’에게 웃음과 기쁨을 되찾아 주라는 임무를 맡게 된다. 하지만 사고뭉치 ‘모자 쓴 고양이’는 집안을 난장판으로 만드는 것도 모자라 마법의 ‘돌림시계’를 잃어버리고 만다. 요원으로서의 능력을 검증받을 수 있는 마지막 기회, ‘모자 쓴 고양이’는 ‘가비’와 ‘세바스찬’ 남매에게 도움을 요청하는데... 과연 ‘돌림시계’를 되찾고 남매의 소원도 이루어줄 수 있을까?",
+        "releaseDate": "2026-10-31",
+        "rating": 7.1,
+        "popularity": 33.7473
       },
       {
-        "id": 1401586,
+        "id": 1870711,
         "mediaType": "movie",
-        "title": "수퍼 소닉 4",
-        "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/d3YpWUxLr2cTUTjIDfeOchw4nO9.jpg",
+        "title": "Avengers: Doomsday World Premiere",
+        "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/fayItKZbAVYe5hU0K3nza6RcKHO.jpg",
         "description": "",
-        "releaseDate": "2027-03-11",
-        "rating": 0,
-        "popularity": 46.746
+        "releaseDate": "2026-12-14",
+        "rating": 6.4,
+        "popularity": 41.0135
       },
       {
-        "id": 1137888,
+        "id": 1423191,
         "mediaType": "movie",
-        "title": "가방을 든 남자",
-        "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/jZc7WWrhmVgFQ7TaOCv04NzMgaM.jpg",
-        "description": "불량 엘프가 원한을 품고 산타의 상징적인 빨간 가방을 훔치면서 크리스마스가 위기에 처한다. 일 년 중 가장 중대한 밤이 코앞으로 다가오자, 산타는 '못된 아이 명단'에서 도둑을 한 명 영입한다. 그 도둑은 범죄에 도가 튼 괴짜들을 모으고 엘프와 순록의 도움을 받아 인생에서 가장 대담한 도둑질에 도전한다.",
-        "releaseDate": "2026-12-02",
-        "rating": 6.6,
-        "popularity": 108.7455
+        "title": "레지던트 이블: 0번째 밤",
+        "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/fQX4fRsagskLvCXnvPfdvh62QTG.jpg",
+        "description": "의료 택배 기사 브라이언은 긴급 배달을 맡아 심야에 라쿤 시티 종합 병원으로 향한다. 눈발을 헤치며 가던 중 갑자기 차로 뛰어든 누군가를 치게 되고, 죽은 줄 알았던 이가 다시 그를 덮쳐온다. 하나인 줄 알았던 정체불명의 존재들은 끊임없이 늘어나고, 통신마저 끊긴다. 브라이언은 자신이 무엇을 배달하고 있는지도 모른 채 눈앞에 닥친 존재들을 피해 필사의 사투를 벌이는데…",
+        "releaseDate": "2026-09-16",
+        "rating": 7.5,
+        "popularity": 69.1502
       },
       {
-        "id": 1153576,
+        "id": 1458099,
         "mediaType": "movie",
-        "title": "스트리트 파이터",
-        "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/3EgtiR2ewNQxjJ1qizhDe4IrpPk.jpg",
-        "description": "1993년, 숙명의 라이벌 류와 켄은 미스터리한 여성 춘리의 제안으로 세계 최강의 파이터들이 모인 '월드 워리어 토너먼트'에 참여하게 된다. 라운드가 거듭될수록 두 사람은 목숨을 건 배틀 로얄 속에 숨겨진 거대한 음모의 실체를 마주하게 되는데…",
-        "releaseDate": "2026-10-13",
-        "rating": 6.5,
-        "popularity": 73.4881
+        "title": "디 온리 리빙 픽포켓 인 뉴욕",
+        "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/zNh3rksFBTAGC426LBTwQlhehdB.jpg",
+        "description": "현금 대신 스마트폰과 카드가 일상이 된 뉴욕에서, 해리 리먼은 이제 설 자리를 잃어가는 노년의 소매치기다. 하지만 몸을 가누지 못하는 아내 로지의 치료비와 생계를 책임져야 하기에 오늘도 낡은 손기술에 의지해 거리로 나선다. 어느 날 밤, 해리는 부유한 청년 딜런의 소지품과 함께 정체불명의 저장 장치를 훔쳐 장물아비의 소개로 차이나타운에 팔아넘긴다. 그러나 그 물건은 거액의 암호화폐가 담긴 범죄 조직 후계자의 지갑이었고, 추적 신호를 따라 들이닥친 딜런은 로지를 위협하며 6시간 안에 장치를 되찾아오라 협박한다. 결국 해리는 오랜 인연인 워런 형사에게 단서를 얻어, 이미 손에서 떠난 장치를 되찾고 아내를 살리기 위해 뉴욕 전역을 내달리는 필사의 사투를 벌인다.",
+        "releaseDate": "2026-10-16",
+        "rating": 7.1,
+        "popularity": 59.561
       },
       {
-        "id": 1255833,
+        "id": 791523,
         "mediaType": "movie",
-        "title": "웨일폴: 고래에 먹힌 남자",
-        "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/6ke2azOZ9sfe7SMn7rPhQWd0FPD.jpg",
-        "description": "사라진 아버지의 유해를 찾기 위해 바다로 뛰어든 다이버 ‘제이’. 하지만 심해에서 거센 물살에 휩쓸려 무게 60톤, 길이 24m에 다르는 거대한 향유고래에게 산 채로 먹히고 만다. 공기 탱크의 잔압계는 점점 빠르게 줄어들고, 빠져나갈 곳도, 멈출 수도 없는 살아있는 고래 뱃속에서 살아남기 위한 필사의 사투를 벌이는데…",
-        "releaseDate": "2026-10-14",
-        "rating": 7.2,
-        "popularity": 60.5054
+        "title": "와일드우드",
+        "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/31ZIoqUppTo6k0TVCxTJ5k701LU.jpg",
+        "description": "어린 남동생이 까마귀 떼에게 납치되자, 당차고 고집 센 십 대 소녀 프루는 동생을 되찾기 위해 필사적인 구출 작전에 나선다. 그녀가 향한 곳은 오리건주 포틀랜드 너머에 숨겨진 금단의 숲, ‘와일드우드’. 이곳은 말을 하는 동물들과 무법자들, 신비로운 존재들이 살아가는 낯선 세계다. 프루는 어딘가 어설프지만 충직한 친구 커티스와 함께 숲속으로 들어가고, 동생을 찾아 헤매는 과정에서 서로 대립하는 여러 세력과 마주한다. 한편, 어린 아들을 잃은 슬픔과 집착에 사로잡힌 마녀 알렉산드라는 아들을 되찾기 위해 숲 전체를 위협하는 위험한 계획을 추진하고 있다. 점차 와일드우드의 운명을 둘러싼 거대한 갈등에 휘말린 프루와 커티스. 동생을 구하기 위한 여정은 숲의 미래를 지키기 위한 모험으로 확대되고, 프루는 그 과정에서 자신도 미처 알지 못했던 용기와 내면의 힘을 발견하게 된다. 소중한 가족과 위기에 처한 와일드우드를 지키기 위해, 프루는 자신의 모든 것을 건 선택을 해야 한다.",
+        "releaseDate": "2026-10-22",
+        "rating": 8.3,
+        "popularity": 68.6935
+      },
+      {
+        "id": 656908,
+        "mediaType": "movie",
+        "title": "라마야나",
+        "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/6Ly3oq7xwK1jeh13YMWbhkv9UCm.jpg",
+        "description": "고대 왕국 아요디아의 왕자 라마는 형제들과 함께 자라며 왕위를 이을 자로서 덕과 무예를 갈고닦는다. 수많은 시험을 이겨내고 미틸라의 공주 시타와 혼인한 그는 백성의 축복 속에 왕위 계승을 눈앞에 두지만, 아버지 다샤라타 왕이 오래전에 맺은 약속 하나가 모든 것을 뒤바꾼다. 라마는 아버지의 맹세를 지키기 위해 왕좌를 내려놓고 14년의 유배길에 오르고, 시타와 아우 락슈마나는 기꺼이 그 뒤를 따른다. 한편 바다 건너 황금의 섬 랑카에서는 불멸의 힘을 손에 넣은 마왕 라바나가 복수의 칼날을 갈고 있다. 숲속의 고요한 나날이 이어지던 어느 날, 아득한 옛날부터 라마와 라바나의 운명을 하나로 묶어 온 예언이 마침내 움직이기 시작하는데...",
+        "releaseDate": "2026-11-05",
+        "rating": 7.3,
+        "popularity": 104.1353
+      },
+      {
+        "id": 1389765,
+        "mediaType": "movie",
+        "title": "배트맨: 나이트폴 파트 2",
+        "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/rS1v2H1q78oW5Q4oyudbvFmTWxx.jpg",
+        "description": "",
+        "releaseDate": "2026-12-15",
+        "rating": 8,
+        "popularity": 78.5326
       },
       {
         "id": 1300968,
@@ -301,59 +311,49 @@
         "description": "캐피톨을 비웃어 ‘역대 최하점’을 받은 흙수저 소년 헤이미치. 모두가 소년이 가장 먼저 죽을 것이라며 돈을 걸 때, 1점짜리 천재의 머릿속엔 이미 데스게임의 룰을 부술 완벽한 설계가 끝나 있었다. 생존율 0%, 맹독의 숲에 던져진 48명의 희생양, 오직 완력만 믿고 돌진하는 엘리트들 사이에서 헤이미치의 진짜 사냥감은 다른 참가자가 아닌 ‘시스템’ 그 자체다. 무기는 필요 없다. 오직 지능으로 판을 지배하는 1점짜리 천재의 뇌지컬 생존기가 폭발한다.",
         "releaseDate": "2026-11-18",
         "rating": 7.6,
-        "popularity": 173.852
+        "popularity": 136.3284
       },
       {
-        "id": 1421903,
+        "id": 1377237,
         "mediaType": "movie",
-        "title": "웨어울프",
-        "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/165v56ggJzWLuJlIOMUhFoFo2kK.jpg",
-        "description": "신의 구원조차 닿지 않는 곳, 인간의 얼굴은 벗겨지고 저주받은 늑대가 깨어난다. 보름달이 떠오른 밤이면 뼈와 살이 뒤틀리고 인간의 탈을 찢고 짐승의 본능이 깨어나는 한 남자. 피와 살에 굶주린 채 가족과 함께 몸을 숨기며 살아간다. 밤이 지날수록 점차 인간성을 잃어가던 어느 날, 왕의 명령을 받은 사냥꾼들이 마을에 나타나 늑대 학살에 나서고 어떤 인간도, 늑대도 해칠 수 없는 남자에게 함께할 것을 요구한다. 걷잡을 수 없이 번지는 저주와 잔혹한 운명, 그를 기다리는 것은 구원인가 파멸인가. 어둠을 받아들여라, 영원히!",
-        "releaseDate": "2026-12-24",
-        "rating": 0,
-        "popularity": 16.0632
+        "title": "러너",
+        "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/vJk2TW1QZAmBiD7oj9ZF9EPTYY1.jpg",
+        "description": "브리즈번에서 의뢰인이 누구든 가리지 않고 물건을 운반하는 전직 특수부대 요원 행크. 공항에서 짐을 받아 정해진 장소로 넘기기만 하면 되는 간단한 일이라 여겼지만, 그 앞에 나타난 것은 병원으로 가야 한다고 고집하는 의료 배달원 벤이다. 상자 안에 든 것은 이식용 간, 그것도 몇 시간 안에 수술실에 도착하지 못하면 쓸모없어지는 극희귀 혈액형의 장기다. 이 간이 들어가야만 살 수 있는 어린 소녀가 병원에서 기다리고 있는 가운데, 정체 모를 무장 세력이 두 사람을 집요하게 쫓기 시작한다. 총격과 추격이 이어지는 도로 위에서 성격도 방식도 정반대인 두 남자는 서로를 믿을 수 있을까? 시계는 멈추지 않고, 한 소녀의 목숨을 건 배달은 점점 더 치명적인 사냥으로 변해가는데...",
+        "releaseDate": "2026-09-07",
+        "rating": 8.1,
+        "popularity": 32.1963
       },
       {
-        "id": 1765072,
+        "id": 1058424,
         "mediaType": "movie",
-        "title": "유 캔 씨 에브리씽",
-        "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/9Qd6XmchupY6LCnxACo539JOTip.jpg",
-        "description": "실리콘밸리의 혁신적인 기업가에서 전 세계를 속인 희대의 사기꾼으로 전락한 엘리자베스 홈즈가 교도소 입소를 34일 앞두고 다큐멘터리 제작진을 집으로 초대하면서 시작된 3년간의 기록을 담은 다큐멘터리",
-        "releaseDate": "2026-10-16",
-        "rating": 8.3,
-        "popularity": 82.4196
-      },
-      {
-        "id": 1402181,
-        "mediaType": "movie",
-        "title": "씬",
-        "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
-        "description": "한 유능한 형사가 경찰 일을 떠나려 한다. 하지만 과거에 담당했던 연쇄 살인 사건이 수면 위로 떠오르자 이를 외면하지 못하고, 괴짜들로 구성된 팀의 도움을 받아 수사를 개시한다.",
-        "releaseDate": "2026-11-05",
-        "rating": 7.6,
-        "popularity": 105.2742
+        "title": "호프",
+        "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/ptqlN6mDIAqJjVA86J5eOoG82zc.jpg",
+        "description": "지원해 줄 인력들은 산불을 끄러 갔고, 이젠 통신도 두절됐다. 호포 출장소의 범석과 성애는 노인들뿐인 마을을 지키기 위해 사투를 벌이고, 놈을 쫓아서  산으로 향했던 청년들과 성기는 되려 놈들의 사냥감이 되어 버린다. 무지가 빚어낸 불행의 씨앗은 입장의 차이를 거쳐 온 우주의 비극이 되고야  만다.",
+        "releaseDate": "2026-07-15",
+        "rating": 7.1,
+        "popularity": 43.3341
       }
     ],
     "tvShows": [
       {
-        "id": 256726,
+        "id": 337372,
         "mediaType": "tv",
-        "title": "천천히 강렬하게",
-        "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/uRU07zZ0UtyJLXMRej5OPH07cXe.jpg",
-        "description": "야만과 폭력의 시대에도 누군가는 꿈을 꾸었다. 1960~80년대 한국 연예계, 자신의 전부를 걸고 성공을 향해 달렸던 사람들. 세상을 견디고 눈물을 삼키며 찬란하게 빛났던 그들의 이야기가 펼쳐진다.",
-        "releaseDate": "2026-12-11",
-        "rating": 7,
-        "popularity": 64.3026
+        "title": "Eşref Tek",
+        "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
+        "description": "",
+        "releaseDate": "2026-12-15",
+        "rating": 8.7,
+        "popularity": 1758.2374
       },
       {
-        "id": 64840,
+        "id": 296244,
         "mediaType": "tv",
-        "title": "시그널",
-        "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/mB6FlHFK0A4DPyuGTrlM4QgEkIH.jpg",
-        "description": "현재의 형사들과 과거의 형사가 낡은 무전기로 교감을 나누며 장기 미제사건을 다시 파헤친다. 본의 아니게 연예인 스토킹 혐의로 경찰조사를 받게 된 해영은, 그날 밤 경찰서 한 구석에서 낡은 무전기 하나를 발견한다. 무전기를 통해 해영에게 말을 건네는 이재한이라는 이름의 형사. 놀랍게도 그 사람은 15년 동안 미제로 남아있던 김윤정 유괴사건에 대한 단서를 가르쳐주는데...",
-        "releaseDate": "2016-01-22",
-        "rating": 8.1,
-        "popularity": 50.3003
+        "title": "프리스코 킹",
+        "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
+        "description": "",
+        "releaseDate": "2026-12-18",
+        "rating": 8.6,
+        "popularity": 73.1905
       },
       {
         "id": 259909,
@@ -363,87 +363,7 @@
         "description": "혼수상태에서 깨어난 덱스터 모건은 사라진 아들을 찾기 위해 뉴욕으로 향한다. 동시에 마이애미 경찰서의 엔젤 바티스타가 한 가지 질문을 갖고 찾아오면서, 덱스터는 과거가 자신을 뒤쫓고 있다는 걸 직감한다.",
         "releaseDate": "2025-07-13",
         "rating": 8.5,
-        "popularity": 99.3236
-      },
-      {
-        "id": 336108,
-        "mediaType": "tv",
-        "title": "그리프터스",
-        "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/m25iRuAwxnYTEBVdOH1h5c2V0gg.jpg",
-        "description": "가난에 허덕이는 것도, 가족이 진 빚에 시달리는 것도 지긋지긋한 가브리에우. 온라인 사기로 호화로운 생활을 누리는 그리프터 친구들을 보며 자신도 그 무리에 합류하고 싶은 유혹을 느낀다.",
-        "releaseDate": "2026-12-09",
-        "rating": 5.9,
-        "popularity": 55.1814
-      },
-      {
-        "id": 270596,
-        "mediaType": "tv",
-        "title": "존베네 램지 살인 사건",
-        "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
-        "description": "딸이 살해당한 후, 비탄 속에서 세간의 의심 어린 시선까지 감당해야 했던 패치와 존 램지 부부. 갈등이 깊어지고 언론의 취재 경쟁이 과열되는 가운데, 허점 많은 수사는 좀처럼 진전이 없다.",
-        "releaseDate": "2026-12-10",
-        "rating": 7.4,
-        "popularity": 40.2323
-      },
-      {
-        "id": 103540,
-        "mediaType": "tv",
-        "title": "퍼시 잭슨과 올림포스의 신들",
-        "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/3lCExsvn5CKzfRXFUIp7LIoUgfd.jpg",
-        "description": "괴물들과 상대하고 신들을 따돌리며 미국 곳곳을 탐험하는 것도 모자라 제우스의 번개 화살을 되찾고 전쟁을 저지해야하는 위험천만한 모험이 퍼시를 기다린다. 그는 모험을 함께하는 동료 아나베스, 그로버의 도움으로 평생을 짓누르던 의문, 이 세상에 어떻게 적응할 것이고, 그의 운명은 무엇인지에 대한 답을 찾아간다.",
-        "releaseDate": "2023-12-19",
-        "rating": 7.3,
-        "popularity": 93.5449
-      },
-      {
-        "id": 107113,
-        "mediaType": "tv",
-        "title": "아파트 이웃들이 수상해",
-        "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/33BXgcvSut4IMNiAxVqBDwxIljy.jpg",
-        "description": "뉴욕의 고급 아파트 아르코니아에 사는 찰스와 올리버, 메이블은 서로를 거의 모르고 지낸다. 한물간 배우와 형편이 어려운 공연 연출가, 젊은 예술가인 세 사람의 공통점은 범죄 실화 팟캐스트를 즐겨 듣는다는 것이다. 어느 날 이웃 팀 코노가 숨진 채 발견되고, 세 사람은 경찰의 판단만으로 설명되지 않는 정황에 관심을 갖는다. 평소 귀로만 즐기던 사건을 직접 조사하기로 한 이들은 각자의 경험과 추리를 보태고, 수사 과정을 팟캐스트로 만들기 시작한다. 그러나 문을 두드릴 때마다 주민들의 수상한 사연이 드러나고, 함께 움직이는 동료들에게도 쉽게 말할 수 없는 비밀이 있다. 엘리베이터에서 스쳐 지나던 얼굴들 사이에 답이 있다고 믿는 세 사람의 녹음기는 멈추지 않는다.",
-        "releaseDate": "2021-08-31",
-        "rating": 8.4,
-        "popularity": 148.2484
-      },
-      {
-        "id": 250670,
-        "mediaType": "tv",
-        "title": "맥스턴 홀 - 너와 나의 세계",
-        "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/7ZHuCH5fo6Bi0AnSucBwdRP6kdw.jpg",
-        "description": "맥스턴 홀 사립 학교에서 루비는 우연히 엄청난 비밀을 목격한다. 거만한 재벌 2세인 제임스 보퍼트는 어쩔 수 없이 뛰어난 장학생 루비의 입을 막으려 한다. 티격태격하던 두 사람 사이에는 묘한 불꽃이 튀게 되는데...",
-        "releaseDate": "2024-05-09",
-        "rating": 8.3,
-        "popularity": 48.9295
-      },
-      {
-        "id": 224377,
-        "mediaType": "tv",
-        "title": "해리 포터",
-        "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/inT1KtYr3oBDucxmDTwbZdYdMUG.jpg",
-        "description": "",
-        "releaseDate": "2026-12-25",
-        "rating": 0,
-        "popularity": 29.7088
-      },
-      {
-        "id": 258862,
-        "mediaType": "tv",
-        "title": "신의 구슬",
-        "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/tBuaSpNvlRcHXbL5GonERovEFxR.jpg",
-        "description": "30년 가까이 지속되는 대몽 항전의 패색이 짙어가던 서기 1258년, 몽골의 대군이 또다시 고려로 침입해 왔다. 고려의 황제는 관세음보살이 의상대사에게 전해주었다는 호국의 보물(*고려판 성배)인 관음보주를 가져오라는 명을 내린다. 백성들의 항전 의지를 일깨울 마지막 희망을 찾기 위해, 야별초 최정예 전사들로 구성된 호송대는 어명을 받들어 강도를 떠난다. 그들은 적지나 다름없는 몽골군의 눈을 피하고, 초토화된 벌판을 지나 백두대간의 험산준령을 넘어야 하는 극한의 여정을 마주하게 된다. 육지에 도달한 호송대는 지금까지 알던 고려의 모습이라고는 할 수 없을 정도로 처참한 상황을 마주하게 되고, 숨 돌릴 틈도 없이 몽골군 최강의 부대에게 추격을 당하게 되는데…",
-        "releaseDate": "2026-12-05",
-        "rating": 6.5,
-        "popularity": 47.6671
-      },
-      {
-        "id": 124364,
-        "mediaType": "tv",
-        "title": "프롬",
-        "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/wjaz71csFQWCvXkXDuIptfqwY7R.jpg",
-        "description": "미국 중부에 있는 악몽 같은 도시가 들어오는 모든 사람들을 함정에 빠뜨리고 있다. 주민들은 정상의식을 유지하고 탈출구를 찾기 위해 고군분투하고 있지만, 특히 해가 질 때 나오는 무서운 생물들을 포함한 주변 숲의 위협에서도 살아남아야 한다.",
-        "releaseDate": "2022-02-20",
-        "rating": 8.5,
-        "popularity": 178.1022
+        "popularity": 117.6374
       },
       {
         "id": 153312,
@@ -453,17 +373,77 @@
         "description": "조직을 위해 입을 다문 채 25년을 교도소에서 보낸 뉴욕 마피아의 카포 드와이트 맨프레디. 출소한 그를 기다린 것은 보상이 아니라 오클라호마주 털사로 가서 새 사업을 일구라는 사실상의 추방 명령이다. 스마트폰조차 낯선 일흔다섯의 노장은 공항에서 만난 택시 기사 타이슨을 운전기사로 고용하고, 무허가로 영업하던 대마초 판매점을 첫 사업 상대로 삼아 낯선 땅에 자신만의 조직을 꾸리기 시작한다. 하지만 털사에는 이미 영역을 지키려는 폭주족 갱단이 버티고 있고, 연방 수사기관의 감시도 그를 뒤쫓는다. 자신을 버린 옛 조직에 등을 돌린 드와이트는 노련한 수완과 주먹으로 털사의 새로운 왕이 되려 한다.",
         "releaseDate": "2022-11-13",
         "rating": 8.3,
-        "popularity": 215.1652
+        "popularity": 226.511
       },
       {
-        "id": 72748,
+        "id": 256726,
         "mediaType": "tv",
-        "title": "스트라이크",
-        "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/mdOZcRbUQQeZc92xBfzSyXNLSXt.jpg",
-        "description": "한 남자가 스트라이크를 찾아와 어릴 때 죽은 여자아이의 이야기를 하며 사건을 의뢰하는데, 동시에 들어온 한 정부 관료의 의뢰와 서로 맞물려 있다. 스트라이크와 로빈은 여자아이의 죽음을 풀어 두 의뢰를 모두 해결하려 하는데...",
-        "releaseDate": "2017-08-27",
-        "rating": 7.3,
-        "popularity": 52.5134
+        "title": "천천히 강렬하게",
+        "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/5SzLNVXBqpukDEwYkkocXZy8dd.jpg",
+        "description": "야만과 폭력의 시대에도 누군가는 꿈을 꾸었다. 1960~80년대 한국 연예계, 자신의 전부를 걸고 성공을 향해 달렸던 사람들. 세상을 견디고 눈물을 삼키며 찬란하게 빛났던 그들의 이야기가 펼쳐진다.",
+        "releaseDate": "2026-12-11",
+        "rating": 7.9,
+        "popularity": 71.5077
+      },
+      {
+        "id": 224377,
+        "mediaType": "tv",
+        "title": "해리 포터",
+        "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/inT1KtYr3oBDucxmDTwbZdYdMUG.jpg",
+        "description": "",
+        "releaseDate": "2026-12-25",
+        "rating": 5.2,
+        "popularity": 28.1773
+      },
+      {
+        "id": 305245,
+        "mediaType": "tv",
+        "title": "Wśród nocnej ciszy",
+        "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/s9TlGRQhIAhmfpShJsJUWe9ebqf.jpg",
+        "description": "",
+        "releaseDate": "2026-11-13",
+        "rating": 7.6,
+        "popularity": 15.0943
+      },
+      {
+        "id": 310818,
+        "mediaType": "tv",
+        "title": "운초령",
+        "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/b6CjIEzbhkjkLKPSNpb97WBGzG8.jpg",
+        "description": "전생에서 명문가의 딸 운초는 가난한 집안에 시집가 남편과 시댁을 위해 헌신했지만, 배신과 독살로 가문이 멸문당하는 비극을 겪는다. 회귀한 그녀는 온화함을 무기로, 냉철함을 방패로 삼아 치밀하게 복수를 계획하고, 권력 다툼 속에서 자신의 운명을 개척해 나간다.",
+        "releaseDate": "2026-12-09",
+        "rating": 7.7,
+        "popularity": 108.9646
+      },
+      {
+        "id": 124364,
+        "mediaType": "tv",
+        "title": "프롬",
+        "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/wjaz71csFQWCvXkXDuIptfqwY7R.jpg",
+        "description": "미국 중부에 있는 악몽 같은 도시가 들어오는 모든 사람들을 함정에 빠뜨리고 있다. 주민들은 정상의식을 유지하고 탈출구를 찾기 위해 고군분투하고 있지만, 특히 해가 질 때 나오는 무서운 생물들을 포함한 주변 숲의 위협에서도 살아남아야 한다.",
+        "releaseDate": "2022-02-20",
+        "rating": 8.5,
+        "popularity": 153.7152
+      },
+      {
+        "id": 220542,
+        "mediaType": "tv",
+        "title": "약사의 혼잣말",
+        "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/vy9rMVergbppBCflHJyT78dz7mz.jpg",
+        "description": "당나라를 연상시키는 가상의 대국. 화류가에서 약사로 일하던 소녀 마오마오는 납치를 당해 황궁의 후궁에 하녀로 팔려 온다. 연한만 채우고 조용히 나가겠다고 마음먹지만, 황제의 어린 자식들과 비들이 차례로 원인 모를 병에 시달린다는 소식을 듣자 독과 약에 대한 호기심을 참지 못하고 몰래 원인을 밝혀낸다. 정체를 숨기려 했던 마오마오의 재능은 곧 권세 있는 환관 진시의 눈에 띄고, 그녀는 진시의 곁에서 후궁과 조정에 얽힌 기묘한 사건들을 하나씩 풀어나가게 된다. 날카로운 관찰력과 해박한 지식으로 무장한 마오마오 앞에 화려한 궁궐 뒤에 감춰진 음모가 서서히 모습을 드러낸다.",
+        "releaseDate": "2023-10-22",
+        "rating": 8.7,
+        "popularity": 111.6833
+      },
+      {
+        "id": 253372,
+        "mediaType": "tv",
+        "title": "인스티튜트",
+        "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/4MwXkOAMd9ObxdacasPFM32n9dZ.jpg",
+        "description": "한밤중, 미니애폴리스의 교외에 위치한 열두 살 루크의 집에 괴한들이 침입해 부모님을 살해하고 루크를 납치한다. 루크는 원래 자신의 것과 거의 똑같은 모양으로 꾸며져 있는 방에서 깨어난다. 그곳은 TP(텔레파시)와 TK(염력)을 가진 아이들을 모아놓고 가혹한 훈련과 실험을 통해 그들의 능력을 키워 테러에 사용하는 ‘시설’이었다. 루크는 고문과 체벌을 당하며 자신이 익히 알아 온 세계관이 완전히 뒤바뀌는 경험을 하고, 그곳을 탈출하기로 결심한다. 귀에는 GPS칩이 삽입되어 있고, ‘시설’은 인근에 집이라고는 없는 깊은 숲속에 자리한 채 철책으로 둘러싸여 있으며, 루크 자신은 부모님의 죽음에 유력한 용의자로 지목되어 있는 등 상황은 그에게 전혀 유리하지 않다. 하지만 실험 약물의 부작용으로 입소자가 죽는 사건이 발생하자, 루크는 인간으로서의 자신을 잃느니 차라리 죽는 게 낫다는 생각에 정신이 번쩍 드는데…….",
+        "releaseDate": "2025-07-13",
+        "rating": 7.5,
+        "popularity": 18.5196
       },
       {
         "id": 291507,
@@ -473,7 +453,7 @@
         "description": "핼러윈 밤, 여학생 댄스팀의 입단식이 끔찍한 사태로 번지면서 단원들이 가톨릭적 죄책감과 불경한 욕망, 섬뜩한 환영에 휩싸인다.",
         "releaseDate": "2026-11-11",
         "rating": 8,
-        "popularity": 66.1579
+        "popularity": 54.9979
       },
       {
         "id": 254630,
@@ -482,18 +462,18 @@
         "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
         "description": "강도 한 건을 계획하는 데 12개월, 실행하는 데 12시간이 걸리고 12일 안에 잡히지 않는 범인은 영영 잡히지 않는다. FBI 요원과 전문 범죄자는 세 개의 시간대를 배경으로 유럽 전역을 누비며 목숨을 걸고 추격전을 벌인다.",
         "releaseDate": "2026-11-12",
-        "rating": 6,
-        "popularity": 38.2672
+        "rating": 6.1,
+        "popularity": 35.2671
       },
       {
-        "id": 171802,
+        "id": 456,
         "mediaType": "tv",
-        "title": "블레이드 러너 2099",
-        "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/rxMzKKWjBCoskUU5z4tBlez6Veb.jpg",
-        "description": "도망자 신세에서 블레이드 러너가 된 코라는 죽음을 앞둔 리플리컨트 올웬과 손잡고, 재탄생한 로스앤젤레스에서 탈주자를 추적한다. 그 과정에서 두 사람은 위태로운 도시를 파멸시킬 수도 있는 진실을 마주하게 된다.",
-        "releaseDate": "2026-11-24",
-        "rating": 6.4,
-        "popularity": 52.11
+        "title": "심슨 가족",
+        "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/7HKQieF8YqXgTwBVjWFGWaEKNS7.jpg",
+        "description": "1989년 12월 FOX에서 방영을 시작한 애니메이션. 미국의 스프링필드를 배경으로 먹는 걸 유난히 밝히고 게으르며 독특한 성격의 가장 호머, 항상 사고만 치고 다니는 남편과 아이들의 뒤치다꺼리를 도맡아 하는 엄마 마지, 하루라도 장난을 치지 않고 넘어가는 날이 없는 장난꾸러기 아들 바트, 나이에 비해 꽤나 어른스럽고 똑똑한 리사, 그리고 말은 한마디도 못하지만 의외의 대활약을 보여주는 막내 메기 등 각각의 개성 만점 가족 구성원들이 펼치는 극적인 하루하루를 그리고 있다.",
+        "releaseDate": "1989-12-17",
+        "rating": 8,
+        "popularity": 372.2348
       },
       {
         "id": 84773,
@@ -503,37 +483,57 @@
         "description": "익숙하고도 새로운 캐릭터들은 가운데땅에서의 악의 부활을 마주한다. 안개산맥의 가장 어두운 곳부터 린돈의 장엄한 숲까지, 그리고 누메노르 섬 왕국부터 지도의 가장 먼 곳에 이르기까지 다양한 왕국과 캐릭터들은 운명을 다한 후에도 오래도록 지속될 유산을 남길 것이다.",
         "releaseDate": "2022-09-01",
         "rating": 7.2,
-        "popularity": 134.8187
+        "popularity": 110.9555
       },
       {
-        "id": 213375,
+        "id": 247718,
         "mediaType": "tv",
-        "title": "비전퀘스트",
-        "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/eVuezVy7d7h4OWJHbdEagWAHKQd.jpg",
-        "description": "자신을 무기로 만들려는 자들을 피해 도망친 비전. 새롭게 태어난 그는 존재의 의미를 찾아 자신 안에 내장된 AI들, F.R.I.D.A.Y., E.D.I.T.H., J.A.R.V.I.S. 그리고 악명 높은 울트론과 대화를 나누며 답을 구한다. 하지만 자신의 목에 걸린 현상금 때문에 조용했던 삶은 산산조각 나고, 비전은 아들이 환생한 존재일지도 모르는 의문의 소년 토마스 셰퍼드와 함께 쫓기는 신세가 된다. 살아남기 위해서는 자신의 본성을 마주하고, 내면에 도사린 울트론의 유혹에 맞서며, 곁에 있는 어린 소년에게 숨겨진 비밀을 풀어야 한다.",
-        "releaseDate": "2026-10-13",
+        "title": "몹랜드",
+        "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/5Xc7WpWsgflfgEMoBlf9TmWhfbH.jpg",
+        "description": "런던을 배경으로 강력한 국제 범죄 조직의 수장인 해리건 가족이 자신들의 영향력을 유지하기 위해 고군분투하는 이야기를 중심으로 전개된다. 해리건 가족이 경쟁 조직인 스티븐슨 가문과의 갈등 속에서 권력과 생존을 위해 벌이는 치열한 싸움과, 범죄 세계의 복잡한 관계와 음모를 다룬다.",
+        "releaseDate": "2025-03-30",
+        "rating": 8.7,
+        "popularity": 116.8526
+      },
+      {
+        "id": 64840,
+        "mediaType": "tv",
+        "title": "시그널",
+        "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/mB6FlHFK0A4DPyuGTrlM4QgEkIH.jpg",
+        "description": "현재의 형사들과 과거의 형사가 낡은 무전기로 교감을 나누며 장기 미제사건을 다시 파헤친다. 본의 아니게 연예인 스토킹 혐의로 경찰조사를 받게 된 해영은, 그날 밤 경찰서 한 구석에서 낡은 무전기 하나를 발견한다. 무전기를 통해 해영에게 말을 건네는 이재한이라는 이름의 형사. 놀랍게도 그 사람은 15년 동안 미제로 남아있던 김윤정 유괴사건에 대한 단서를 가르쳐주는데...",
+        "releaseDate": "2016-01-22",
         "rating": 8.1,
-        "popularity": 48.9825
+        "popularity": 33.6961
       },
       {
-        "id": 294607,
+        "id": 292741,
         "mediaType": "tv",
-        "title": "트리니티",
-        "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
-        "description": "투지 넘치는 해군 장교가 국방부 장관과 뜻밖의 인연을 맺으면서 전 세계를 위협하는 일련의 비밀을 파헤치기 시작한다. 그 비밀엔 어쩌면 장관도 연루됐을지 모른다.",
-        "releaseDate": "2026-12-01",
-        "rating": 6,
-        "popularity": 41.4685
+        "title": "'녹턴' - Nocturne",
+        "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/cL5V8GulG2GEeSJb3GkNblWeUmQ.jpg",
+        "description": "악명 높은 연쇄 살인마 유렉 월터의 피해자가 살아 돌아오자 조나 린 형사는 실종 상태인 다른 한 사람을 찾기 위해 시간과의 싸움을 시작하고 그의 후배 사가 바우어는 살인마에게서 직접 단서를 얻기 위해 위장 잠입을 감행한다.",
+        "releaseDate": "2026-10-29",
+        "rating": 7.6,
+        "popularity": 66.4448
       },
       {
-        "id": 302987,
+        "id": 73223,
         "mediaType": "tv",
-        "title": "기프트",
-        "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/w3NxDgY72aQ8AphxUPGGH5rd2RV.jpg",
-        "description": "불의의 사고 이후 남다른 능력이 생긴 프로팀 야구 코치가 아마추어 꼴찌 팀인 덕천고 야구부 감독으로 부임하면서 벌어지는 뜨겁고 치열하고 눈물나는 한 시즌의 이야기",
-        "releaseDate": "2026-12-05",
-        "rating": 6,
-        "popularity": 19.3951
+        "title": "블랙 클로버",
+        "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/yLZS7lrY9GrWrzpMKSNkAfJNXCP.jpg",
+        "description": "어린 시절 부모에게 버림을 받고 빈민 지역 교회에서 자란 아스타와 라이벌 유노. 두 사람은 마법 세계의 정점인 마법제가 되겠다는 목표를 가지고 있다. 그러나 아스타는 전혀 마력을 가지고 있지 않아 마법 기술을 쓰지 못하는 반면, 유노는 어린 나이에도 불구하고 엄청난 마법의 소유자로 촉망 받는다. 시간이 흘러 두 사람은 15세가 되고, 마력을 가진 15세 아이들에게 마법기사단에 들어갈 수 있는 기회가 찾아온다.",
+        "releaseDate": "2017-10-03",
+        "rating": 8.5,
+        "popularity": 41.5879
+      },
+      {
+        "id": 291074,
+        "mediaType": "tv",
+        "title": "ted: the animated series",
+        "image": "https://media.themoviedb.org/t/p/w220_and_h330_face/xG2uaXJfosfKPUzO3ZkaOgECvYy.jpg",
+        "description": "",
+        "releaseDate": "2026-12-17",
+        "rating": 7.5,
+        "popularity": 23.8381
       }
     ]
   }

@@ -1,0 +1,24 @@
+{
+  "id": 1286656,
+  "mediaType": "movie",
+  "title": "아이 플레이 록키",
+  "originalTitle": "I Play Rocky",
+  "tagline": "진정한 언더독 스토리",
+  "genres": [
+    {
+      "id": 18,
+      "name": "드라마"
+    },
+    {
+      "id": 36,
+      "name": "역사"
+    }
+  ],
+  "rating": 8.1,
+  "releaseDate": "2026-11-06",
+  "overview": "1970년대 뉴욕, 무명 배우 실베스터는 오디션마다 '깡패 2' 같은 단역만 전전하다 집세를 내지 못해 거리에서 잠을 청하는 신세가 된다. 극장 매표소에서 만난 사샤는 원하는 배역이 없다면 직접 써 보라고 권하고, 두 사람은 함께 로스앤젤레스로 떠난다. 주차 요원으로 일하며 원고를 쓰던 어느 밤, 술집 TV 속에서 모두가 금세 쓰러지리라 여긴 무명 복서가 챔피언을 상대로 15라운드를 버텨 낸다. 그 길로 사흘 밤낮을 매달려 완성한 시나리오가 바로 '록키'. 제작자들은 원고에 반해 몸값을 계속 올려 부르지만, 실베스터가 내건 조건은 록키를 자신이 연기한다는 것 하나뿐이다. 끝내 고집을 꺾지 못한 제작진이 내민 계약서에는 촬영이 하루라도 밀리면 언제든 주연을 갈아 치울 수 있다는 조항이 붙어 있는데...  \"각본을 쓴 순간, 그는 이미 링 위에 올라 있었다\"",
+  "posterUrl": "https://media.themoviedb.org/t/p/w220_and_h330_face/r5hUJFz3oP6sRbSTTpZHcR5R3nr.jpg",
+  "backdropUrl": "https://media.themoviedb.org/t/p/w780/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
+  "homepage": "",
+  "runtime": 128
+}

@@ -1,0 +1,32 @@
+{
+  "id": 940009,
+  "mediaType": "movie",
+  "title": "레이 건",
+  "originalTitle": "Ray Gunn",
+  "tagline": "",
+  "genres": [
+    {
+      "id": 16,
+      "name": "애니메이션"
+    },
+    {
+      "id": 878,
+      "name": "SF"
+    },
+    {
+      "id": 80,
+      "name": "범죄"
+    },
+    {
+      "id": 9648,
+      "name": "미스터리"
+    }
+  ],
+  "rating": 7.9,
+  "releaseDate": "2026-12-02",
+  "overview": "1939년을 배경으로 한 대체 미래의 거대 도시 메트로피아. 기계와 로봇이 탐정업을 주도하는 시대에 보기 드문 인간 사립탐정 레이 건은 외계인 조수 아이라와 함께 인기 스타 비너스 노바가 얽힌 의문의 살인 사건을 파헤친다.",
+  "posterUrl": "https://media.themoviedb.org/t/p/w220_and_h330_face/cYnxwYJjtHp1wPUlQncGElz47PO.jpg",
+  "backdropUrl": "https://media.themoviedb.org/t/p/w780/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
+  "homepage": "",
+  "runtime": 120
+}

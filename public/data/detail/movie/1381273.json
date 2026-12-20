@@ -1,0 +1,28 @@
+{
+  "id": 1381273,
+  "mediaType": "movie",
+  "title": "페이퍼 타이거",
+  "originalTitle": "Paper Tiger",
+  "tagline": "",
+  "genres": [
+    {
+      "id": 80,
+      "name": "범죄"
+    },
+    {
+      "id": 18,
+      "name": "드라마"
+    },
+    {
+      "id": 53,
+      "name": "스릴러"
+    }
+  ],
+  "rating": 7.1,
+  "releaseDate": "2026-11-13",
+  "overview": "1986년 뉴욕 퀸스. 두 아들을 아이비리그에 보내고 싶은 엔지니어 어윈과 값비싼 이혼 소송에 쫓기는 전직 경찰 게리, 두 형제는 모두 돈이 절실하다. 형의 인맥과 동생의 기술로 부두의 러시아 이민자 업체들에 환경 규제 자문을 해 주자는 게리의 제안은 그럴듯했다. 하지만 아들들에게 일터를 보여 주려 밤중에 그곳을 다시 찾은 어윈은 불법 투기를 준비하는 광경을 목격하고, 아이들과 함께 협박을 당한다. 업체의 주인인 마피아 보스 보고야비치는 어윈을 건드리지 않는 대가로 게리에게 자기 밑에서 일하라고 요구하고, 뇌물 한 푼 받지 않던 게리는 돈으로 끝내자며 버틴다. 그리고 며칠 뒤, 누군가 한밤중에 어윈의 집에 숨어들어 가구를 옮겨 놓고 잠든 가족을 찍은 사진까지 남긴 채 사라지는데...  \"종이 호랑이라 비웃는 사이, 발톱은 이미 아이들 머리맡에 닿아 있었다\"",
+  "posterUrl": "https://media.themoviedb.org/t/p/w220_and_h330_face/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
+  "backdropUrl": "https://media.themoviedb.org/t/p/w780/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
+  "homepage": "",
+  "runtime": 114
+}

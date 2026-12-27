@@ -1,7 +1,7 @@
 {
   "id": 224377,
   "mediaType": "tv",
-  "title": "해리 포터",
+  "title": "해리 포터와 마법사의 돌",
   "originalTitle": "Harry Potter",
   "tagline": "",
   "genres": [
@@ -14,11 +14,11 @@
       "name": "Action & Adventure"
     }
   ],
-  "rating": 5.2,
+  "rating": 7.9,
   "releaseDate": "2026-12-25",
-  "overview": "",
-  "posterUrl": "https://media.themoviedb.org/t/p/w220_and_h330_face/inT1KtYr3oBDucxmDTwbZdYdMUG.jpg",
-  "backdropUrl": "https://media.themoviedb.org/t/p/w780/8wWi0uWbHlsp2L304PnRI4CgeHY.jpg",
+  "overview": "해리, 넌 특별하지 않아. 하지만 피튜니아 이모의 말과 달리, 호그와트 마법학교에서 수수께끼 같은 편지가 도착한다. 편지는 해리를 마법과 우정으로 가득한 모험으로 이끌고, 비밀이 숨겨진 호그와트 성으로 인도한다. 해리는 어둠의 마법사에 맞서 용기를 낼 수 있을까.",
+  "posterUrl": "https://media.themoviedb.org/t/p/w220_and_h330_face/3vfyviCMqSw2XgQxuWbcr1vDUme.jpg",
+  "backdropUrl": "https://media.themoviedb.org/t/p/w780/wqN3ZqCQfVYuLFowJ0vBFijcpQH.jpg",
   "homepage": "https://www.harrypotter.com/series",
   "numberOfSeasons": 1,
   "numberOfEpisodes": 8

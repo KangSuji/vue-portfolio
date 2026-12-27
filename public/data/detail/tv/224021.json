@@ -1,0 +1,29 @@
+{
+  "id": 224021,
+  "mediaType": "tv",
+  "title": "오레 살인",
+  "originalTitle": "Åremorden",
+  "tagline": "",
+  "genres": [
+    {
+      "id": 18,
+      "name": "드라마"
+    },
+    {
+      "id": 80,
+      "name": "범죄"
+    },
+    {
+      "id": 9648,
+      "name": "미스터리"
+    }
+  ],
+  "rating": 6.7,
+  "releaseDate": "2025-02-06",
+  "overview": "스톡홀름에서 경찰 업무를 정지당하고 연인에게도 버림받은 한나 올란데르는 마음을 추스르기 위해 언니의 별장이 있는 오레로 향한다. 산과 스키장으로 둘러싸인 휴양지에서 잠시 수사와 멀어지려 하지만, 루시아 축제의 얼어붙은 밤에 한 소녀가 사라진다. 사건을 외면할 수 없는 한나는 낯선 마을에서 실종자의 흔적을 찾기 시작하며 다시 경찰로서의 감각을 되살린다. 지역 경찰 다니엘 린드스코그는 복잡한 가정 형편과 부족한 수사 인력 때문에 내키지 않으면서도 그녀의 도움을 받아들인다. 서로의 방식도 사정도 알지 못하는 두 사람은 함께 움직여야 하지만, 협력이 곧 신뢰를 뜻하지는 않는다. 쉬러 온 여자와 버티고 있던 남자는 눈에 덮인 마을에서 소녀가 사라진 밤을 거슬러 오른다.",
+  "posterUrl": "https://media.themoviedb.org/t/p/w220_and_h330_face/dJDrH6O8ei4Sw4YFgIqmkGnjKre.jpg",
+  "backdropUrl": "https://media.themoviedb.org/t/p/w780/qlAayjAAB4VN9K7IatbHZ2jUFoW.jpg",
+  "homepage": "https://www.netflix.com/title/81748580",
+  "numberOfSeasons": 2,
+  "numberOfEpisodes": 11
+}

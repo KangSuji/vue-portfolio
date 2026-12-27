@@ -1,0 +1,25 @@
+{
+  "id": 207347,
+  "mediaType": "tv",
+  "title": "푸른 상자",
+  "originalTitle": "アオのハコ",
+  "tagline": "",
+  "genres": [
+    {
+      "id": 16,
+      "name": "애니메이션"
+    },
+    {
+      "id": 18,
+      "name": "드라마"
+    }
+  ],
+  "rating": 7.9,
+  "releaseDate": "2024-10-03",
+  "overview": "농구부의 스타 치나츠를 멀리서 지켜보며 줄곧 짝사랑해 온 배드민턴부의 타이키. 그러던 어느 봄날, 두 사람의 거리가 갑자기 가까워지는 깜짝 놀랄 사건이 일어난다.",
+  "posterUrl": "https://media.themoviedb.org/t/p/w220_and_h330_face/H78ZF0JPjl86QxBtkyWhUH3nvr.jpg",
+  "backdropUrl": "https://media.themoviedb.org/t/p/w780/8p39Ud6ZKMixBQ7R4frg2o3idzc.jpg",
+  "homepage": "https://aonohako-anime.com",
+  "numberOfSeasons": 1,
+  "numberOfEpisodes": 37
+}

@@ -1,0 +1,20 @@
+{
+  "id": 1421903,
+  "mediaType": "movie",
+  "title": "웨어울프",
+  "originalTitle": "Werwulf",
+  "tagline": "모든 악몽에는 시작이 있다",
+  "genres": [
+    {
+      "id": 27,
+      "name": "공포"
+    }
+  ],
+  "rating": 7.6,
+  "releaseDate": "2026-12-24",
+  "overview": "헌신과 저주, 그리고 인간 내면에 도사린 악마에 관한 섬뜩한 이야기.",
+  "posterUrl": "https://media.themoviedb.org/t/p/w220_and_h330_face/165v56ggJzWLuJlIOMUhFoFo2kK.jpg",
+  "backdropUrl": "https://media.themoviedb.org/t/p/w780/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
+  "homepage": "",
+  "runtime": 121
+}

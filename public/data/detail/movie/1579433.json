@@ -1,0 +1,24 @@
+{
+  "id": 1579433,
+  "mediaType": "movie",
+  "title": "크로스 2",
+  "originalTitle": "크로스 2",
+  "tagline": "더 강력해진 팀플레이, 액션 부부가 돌아왔다!",
+  "genres": [
+    {
+      "id": 28,
+      "name": "액션"
+    },
+    {
+      "id": 35,
+      "name": "코미디"
+    }
+  ],
+  "rating": 6.7,
+  "releaseDate": "2026-12-25",
+  "overview": "겨우 평화로운 일상을 되찾았는데, 또다시 극한의 임무가 떨어졌다? 전직 요원인 베테랑 살림꾼 남편과 시골로 발령받은 형사 아내. 이번에는 조선 왕실의 보물이 걸린 미션을 비밀리에 수행해야 한다.",
+  "posterUrl": "https://media.themoviedb.org/t/p/w220_and_h330_face/ym2DZMaUA9slGG18LGN7OfvbXeV.jpg",
+  "backdropUrl": "https://media.themoviedb.org/t/p/w780/2L9USMyzeNsSNY3wjyBhrpYZOPS.jpg",
+  "homepage": "",
+  "runtime": 113
+}

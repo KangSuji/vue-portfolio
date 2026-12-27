@@ -1,0 +1,33 @@
+{
+  "id": 243360,
+  "mediaType": "tv",
+  "title": "루드비히 : 퍼즐로 푸는 진실",
+  "originalTitle": "Ludwig",
+  "tagline": "",
+  "genres": [
+    {
+      "id": 9648,
+      "name": "미스터리"
+    },
+    {
+      "id": 80,
+      "name": "범죄"
+    },
+    {
+      "id": 18,
+      "name": "드라마"
+    },
+    {
+      "id": 35,
+      "name": "코미디"
+    }
+  ],
+  "rating": 7.8,
+  "releaseDate": "2024-09-25",
+  "overview": "퍼즐 제작자인 존은 쌍둥이 형 제임스가 실종되자 형사인 형으로 위장해 어린 시절 친구이자 형수인 루시와 함께 사라진 형을 찾으며 살인 사건을 해결해 나간다.",
+  "posterUrl": "https://media.themoviedb.org/t/p/w220_and_h330_face/6xpAG4tJKhRT6y2Uxw2nAJareoQ.jpg",
+  "backdropUrl": "https://media.themoviedb.org/t/p/w780/9HQnJdzu92M81huqyT9jQQyaU6P.jpg",
+  "homepage": "https://www.bbc.co.uk/programmes/m0022wvz",
+  "numberOfSeasons": 2,
+  "numberOfEpisodes": 12
+}

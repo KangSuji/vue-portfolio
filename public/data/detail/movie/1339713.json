@@ -1,0 +1,24 @@
+{
+  "id": 1339713,
+  "mediaType": "movie",
+  "title": "옵세션",
+  "originalTitle": "Obsession",
+  "tagline": "사랑해 줄게, 죽을 때까지",
+  "genres": [
+    {
+      "id": 27,
+      "name": "공포"
+    },
+    {
+      "id": 53,
+      "name": "스릴러"
+    }
+  ],
+  "rating": 8.1,
+  "releaseDate": "2026-05-13",
+  "overview": "니키를 짝사랑하던 베어는 골동품 상점에서 구입한 원 위시 윌로우에 니키가 자신을 가장 사랑하게 해달라고 소원을 빈다. 그날 밤, 두 사람은 연인이 되지만 벗어날 수 없는 끔찍한 일과 마주하게 되는데...",
+  "posterUrl": "https://media.themoviedb.org/t/p/w220_and_h330_face/df4rpubfWy0g7HCzBNtPLLKnoMH.jpg",
+  "backdropUrl": "https://media.themoviedb.org/t/p/w780/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
+  "homepage": "",
+  "runtime": 109
+}

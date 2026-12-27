@@ -1,0 +1,25 @@
+{
+  "id": 82596,
+  "mediaType": "tv",
+  "title": "에밀리, 파리에 가다",
+  "originalTitle": "Emily in Paris",
+  "tagline": "",
+  "genres": [
+    {
+      "id": 18,
+      "name": "드라마"
+    },
+    {
+      "id": 35,
+      "name": "코미디"
+    }
+  ],
+  "rating": 7.5,
+  "releaseDate": "2020-10-02",
+  "overview": "새로운 열정과 새로운 패션. 그리고 새로운 에밀리? 결단력 있는 미국인 마케터 에밀리가 파리에서 꿈꾸던 일을 하게 되면서 새로운 삶과 사랑을 헤쳐 나간다.",
+  "posterUrl": "https://media.themoviedb.org/t/p/w220_and_h330_face/qADiIcbPT27MxUiS9yi4oy9JBZB.jpg",
+  "backdropUrl": "https://media.themoviedb.org/t/p/w780/xkKIruOg4NoADdPjJJrvfiJHRdZ.jpg",
+  "homepage": "https://www.netflix.com/title/81037371",
+  "numberOfSeasons": 6,
+  "numberOfEpisodes": 60
+}
